@@ -141,7 +141,7 @@ a { color: inherit; text-decoration: none; }
 button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
 ::selection { background: var(--green); color: var(--bg); }
 .mono { font-size: 13px; }
-.num, .clock, .nav sup, .loader-count { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.num, .nav sup, .loader-count { font-family: var(--mono); font-variant-numeric: tabular-nums; }
 em, i { font-style: normal; }
 html { scrollbar-color: var(--sage) var(--bg); caret-color: var(--green); }
 :focus-visible { outline: 2px solid var(--green); outline-offset: 4px; border-radius: 4px; }
@@ -384,8 +384,6 @@ body.ready .hero-meta { opacity: 1; transform: none; }
 .mail-row { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin: 44px 0 30px; }
 .mail { font-size: 24px; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .25em; text-decoration-color: var(--muted); }
 .contact-side { display: flex; flex-direction: column; gap: 24px; }
-.contact-side .row { display: flex; justify-content: space-between; padding: 16px 0; border-top: 1px solid var(--line); }
-.contact-side .row span:first-child { color: var(--muted); }
 .socials { display: flex; gap: 12px; flex-wrap: wrap; }
 
 /* ============ FOOTER ============ */
@@ -456,7 +454,6 @@ footer { background: var(--green); color: var(--bg); padding: 70px 0 28px; overf
       <span data-set="dark" data-k="theme.dark">Dark</span>
     </div>
     <a class="cv-top" id="cvTop" hidden target="_blank" rel="noopener" data-k="nav.cv">CV</a>
-    <div class="mono clock" id="clock"></div>
     <button class="menu-btn" id="menuBtn" aria-expanded="false">Menu</button>
   </div>
 </header>
@@ -537,9 +534,6 @@ footer { background: var(--green); color: var(--bg); padding: 70px 0 28px; overf
       </div>
     </div>
     <div class="contact-side" data-fade style="--delay:.2s">
-      <div class="row"><span data-k="contact.status.label">Status</span><span data-k="contact.status.value">Open to projects</span></div>
-      <div class="row"><span data-k="contact.city.label">Based in</span><span id="city"></span></div>
-      <div class="row"><span data-k="contact.time.label">Local time</span><span id="clock2"></span></div>
       <div class="socials" id="socials"></div>
       <a class="pill" id="cvBtn" hidden target="_blank" rel="noopener" data-magnetic><span data-k="contact.cv">Download my CV</span> <svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="m6 10 6 6 6-6"/><path d="M5 20h14"/></svg></a>
       <button class="pill solid" id="mailBtn" data-magnetic><span data-k="contact.mailBtn">Send me a message</span> <svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
@@ -595,8 +589,6 @@ footer { background: var(--green); color: var(--bg); padding: 70px 0 28px; overf
    ===================================================================== */
 const CONFIG = {
   email: "your.email@example.com",       // ← your email
-  city: "Your city, Country",            // ← where you're based
-  timeZone: undefined,                   // ← e.g. "Europe/Paris" (undefined = visitor's time)
   cv: "",                                // ← link to your CV (the admin panel can upload one)
   socials: [
     { label: "GitHub",    url: "#" },
@@ -670,7 +662,6 @@ const FR = {
   "blog.all": "Tout", "blog.tab.blog": "Blog", "blog.tab.veille": "Veille", "blog.empty": "Les premiers articles arrivent bientôt.",
   "contact.line1": "Construisons", "contact.line2": "quelque chose", "contact.line3": "ensemble",
   "contact.copy": "Copier l'email", "contact.copied": "Copié", "contact.copyFail": "Sélectionne et copie au-dessus",
-  "contact.status.label": "Statut", "contact.status.value": "Ouvert aux projets", "contact.city.label": "Basé à", "contact.time.label": "Heure locale",
   "contact.mailBtn": "Envoie-moi un message", "contact.cv": "Télécharger mon CV",
   "form.title": "Un petit mot", "form.name": "Nom", "form.email": "Ton email", "form.msg": "Message", "form.send": "Envoyer",
   "form.note": "Ton appli mail s'ouvre avec le message prêt à partir.",
@@ -767,7 +758,6 @@ $("#c-work").textContent = `(${allProjects})`;
 $("#c-stack").textContent = `(${allStack})`;
 $("#workCount").textContent = `${allProjects} ${txt("work.count")}`;
 $("#mail").textContent = CONFIG.email;
-$("#city").textContent = CONFIG.city;
 if (CONFIG.cv) for (const id of ["#cvBtn", "#cvTop"]) { $(id).href = safeUrl(CONFIG.cv); $(id).hidden = false; }
 $("#socials").innerHTML = CONFIG.socials.map(s => `<a class="pill" href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener" data-magnetic>${esc(s.label)} ${ICON_UR}</a>`).join("");
 
@@ -848,12 +838,6 @@ $("#cform").addEventListener("submit", e => {
   location.href = `mailto:${encodeURIComponent(CONFIG.email)}?subject=${encodeURIComponent("Portfolio — " + f.get("name"))}&body=${encodeURIComponent(body)}`;
 });
 
-/* ---------- clock ---------- */
-const tick = () => {
-  const t = new Intl.DateTimeFormat(undefined, { hour: "2-digit", minute: "2-digit", timeZone: CONFIG.timeZone }).format(new Date());
-  $("#clock").textContent = t; $("#clock2").textContent = t;
-};
-tick(); setInterval(tick, 15000);
 
 /* ---------- smooth scroll (Lenis) ---------- */
 let lenis = null;
@@ -1611,8 +1595,7 @@ function initAdmin() {
     const c = draft.config;
     return h("div", {},
       h("h3", {}, "Contact"),
-      field("Email (the contact form sends here)", bind(c, "email", "email")), field("City", bind(c, "city")),
-      field("Time zone (e.g. Europe/Paris, empty = visitor's time)", h("input", { type: "text", value: c.timeZone || "", oninput: e => (c.timeZone = e.target.value.trim() || undefined) })),
+      field("Email (the contact form sends here)", bind(c, "email", "email")),
       h("h3", {}, "Social links"),
       (c.socials || []).map((s, i) => h("div", { class: "adm-row" }, field("Label", bind(s, "label")), field("Link (https://…)", bind(s, "url", "url")),
         h("button", { class: "adm-btn del", onclick: () => { c.socials.splice(i, 1); render(); } }, "Remove"))),
@@ -1634,8 +1617,7 @@ function initAdmin() {
     });
     (d.config.socials || []).forEach(s => (s.url = safeUrl(s.url)));
     d.config.cv = url(d.config.cv || "");
-    if (d.config.timeZone === undefined) delete d.config.timeZone;
-    else try { new Intl.DateTimeFormat(undefined, { timeZone: d.config.timeZone }); } catch { delete d.config.timeZone; }
+    delete d.config.city; delete d.config.timeZone;
     d.posts.forEach(p => {
       p.kind = p.kind === "veille" ? "veille" : "blog";
       p.cover = url(p.cover || "");
