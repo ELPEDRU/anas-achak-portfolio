@@ -416,6 +416,40 @@ footer { background: var(--green); color: var(--bg); padding: 70px 0 28px; overf
   .modal-box { grid-template-columns: 1fr; }
   .modal-box .card-preview { --cw: 220px; height: 295px; }
 }
+/* ---------- phones ---------- */
+@media (max-width: 600px) {
+  .hero, .work-sticky { height: 100svh; }
+  .logo { white-space: nowrap; font-size: 16px; }
+  .top-right { gap: 12px; }
+  .theme-sw span { display: none; }
+  .hero-name { font-size: 25vw; top: 55%; }
+  .hero-name .row:first-child { transform: translateX(-6%); }
+  .hero-name .row:last-child { transform: translateX(6%); }
+  .hero-portrait { width: 92vw; }
+  .card { --cw: 104px; }
+  .ring-portrait { width: 56vw; }
+  .work-title { font-size: 44px; bottom: 24px; }
+  .zg { bottom: 74px; }
+  .work-bar { width: 120px; }
+  .year { padding: 22px; }
+  .year-head h3 { font-size: 32px; }
+  .year li { font-size: 16px; }
+  .logo-item { padding: 12px 28px; }
+  .blog-tabs, .posts, .posts-empty { padding-left: 20px; padding-right: 20px; }
+  .posts { grid-template-columns: 1fr; }
+  .mail { font-size: 19px; word-break: break-all; }
+  .foot-bottom { padding: 20px 20px 0; gap: 12px; }
+  .modal-box { padding: 22px; gap: 20px; }
+  .modal-box .card-preview { justify-self: center; }
+  .modal-box h3 { font-size: 44px; }
+  .menu-link { font-size: 52px; }
+  .sheet-box { padding: 24px; }
+  .reader .sheet-box { padding: 40px 20px; }
+  /* iPhones zoom into fields smaller than 16px */
+  .cform input, .cform textarea, .adm input, .adm textarea, .adm select { font-size: 16px; }
+  .adm-box { padding: 20px 18px 150px; }
+  .adm-bar { flex-wrap: wrap; padding: 12px 18px; }
+}
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition-duration: .01s !important; transition-delay: 0s !important; }
 }
@@ -969,6 +1003,8 @@ addEventListener("pointermove", e => {
   ringState.target += dx * 0.006;
   ringState.vel = dx * 0.006;
 });
+// a vertical swipe on a phone becomes a page scroll and ends with pointercancel, not pointerup
+addEventListener("pointercancel", () => { down = null; ringState.dragging = false; stage.classList.remove("dragging"); });
 addEventListener("pointerup", () => {
   if (!down) return;
   const d = down; down = null;
@@ -983,7 +1019,7 @@ cards.forEach(c => {
 
 function renderRing(t, dt) {
   const vw = innerWidth, vh = innerHeight;
-  const R = Math.min(vw * 0.29, 440);
+  const R = vw < 600 ? vw * 0.34 : Math.min(vw * 0.29, 440);
   if (!ringState.dragging) {
     const auto = REDUCED ? 0 : (ringState.hover ? 0.03 : zeroG ? 0.08 : 0.16);
     ringState.target += auto * dt + ringState.vel;
