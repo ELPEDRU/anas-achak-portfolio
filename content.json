@@ -1,1 +1,381 @@
-{}
+{
+ "config": {
+  "email": "your.email@example.com",
+  "city": "Your city, Country",
+  "cv": "",
+  "socials": [
+   {
+    "label": "GitHub",
+    "url": "#"
+   },
+   {
+    "label": "LinkedIn",
+    "url": "#"
+   },
+   {
+    "label": "Instagram",
+    "url": "#"
+   }
+  ]
+ },
+ "projects": {
+  "hand": {
+   "label": {
+    "fr": "Fait main",
+    "en": "Hand-built"
+   },
+   "projects": [
+    {
+     "title": "Weather Now",
+     "year": "2025",
+     "tags": [
+      "HTML",
+      "CSS",
+      "JS"
+     ],
+     "links": [],
+     "v": 0,
+     "c1": "#1f4d3a",
+     "c2": "#2f6b52",
+     "c3": "#f4efe6",
+     "desc": {
+      "fr": "Une appli météo qui récupère des données en direct depuis une API. Écrite ligne par ligne — sans IA.",
+      "en": "A weather app that pulls live data from an API. Written line by line — no AI."
+     }
+    },
+    {
+     "title": "Quiz Game",
+     "year": "2025",
+     "tags": [
+      "JS",
+      "DOM"
+     ],
+     "links": [],
+     "v": 1,
+     "c1": "#e9d8b4",
+     "c2": "#d8c294",
+     "c3": "#1b2420",
+     "desc": {
+      "fr": "Un quiz chronométré avec scores et classement enregistrés dans le navigateur.",
+      "en": "A timed quiz with scores and a leaderboard stored in the browser."
+     }
+    },
+    {
+     "title": "Todo Board",
+     "year": "2025",
+     "tags": [
+      "HTML",
+      "CSS",
+      "JS"
+     ],
+     "links": [],
+     "v": 2,
+     "c1": "#c8d6c4",
+     "c2": "#a9bfa5",
+     "c3": "#1b2420",
+     "desc": {
+      "fr": "Un tableau de tâches en glisser-déposer — mon premier vrai projet avec des événements et un état.",
+      "en": "A drag-and-drop task board — my first real project with events and state."
+     }
+    },
+    {
+     "title": "Calculator",
+     "year": "2024",
+     "tags": [
+      "JS"
+     ],
+     "links": [],
+     "v": 3,
+     "c1": "#2b2f2c",
+     "c2": "#9db4a0",
+     "c3": "#f4efe6",
+     "desc": {
+      "fr": "Une calculatrice simple, utilisable au clavier, avec un historique.",
+      "en": "A clean calculator with keyboard support and a history panel."
+     }
+    },
+    {
+     "title": "Landing v1",
+     "year": "2024",
+     "tags": [
+      "HTML",
+      "CSS"
+     ],
+     "links": [],
+     "v": 4,
+     "c1": "#d9cbe0",
+     "c2": "#c3afcf",
+     "c3": "#1b2420",
+     "desc": {
+      "fr": "Ma première landing page, entièrement responsive, faite avec Flexbox et Grid.",
+      "en": "My first landing page, fully responsive, built with Flexbox and Grid."
+     }
+    },
+    {
+     "title": "PHP Blog",
+     "year": "2025",
+     "tags": [
+      "PHP",
+      "MySQL"
+     ],
+     "links": [],
+     "v": 5,
+     "c1": "#f1e6d2",
+     "c2": "#1f4d3a",
+     "c3": "#1b2420",
+     "desc": {
+      "fr": "Un petit blog avec connexion, articles et commentaires, sur une base MySQL.",
+      "en": "A small blog with login, posts and comments, backed by a MySQL database."
+     }
+    }
+   ]
+  },
+  "vibe": {
+   "label": {
+    "fr": "Vibe-codé",
+    "en": "Vibe-coded"
+   },
+   "projects": [
+    {
+     "title": "Studio Site",
+     "year": "2026",
+     "tags": [
+      "Claude",
+      "Next.js"
+     ],
+     "links": [],
+     "v": 2,
+     "c1": "#bcd3dd",
+     "c2": "#9dbccb",
+     "c3": "#1b2420",
+     "desc": {
+      "fr": "Un site complet de studio, généré puis peaufiné avec des outils d'IA.",
+      "en": "A full studio website generated and refined with AI tools."
+     }
+    },
+    {
+     "title": "Game Stats",
+     "year": "2026",
+     "tags": [
+      "Cursor",
+      "React"
+     ],
+     "links": [],
+     "v": 0,
+     "c1": "#1b2420",
+     "c2": "#1f4d3a",
+     "c3": "#e9d8b4",
+     "desc": {
+      "fr": "Un tableau de stats pour un jeu, vibe-codé en un week-end.",
+      "en": "A stats dashboard for a game, vibe-coded in a weekend."
+     }
+    },
+    {
+     "title": "Recipe AI",
+     "year": "2026",
+     "tags": [
+      "Lovable"
+     ],
+     "links": [],
+     "v": 4,
+     "c1": "#f0c9b0",
+     "c2": "#e6ad8b",
+     "c3": "#1b2420",
+     "desc": {
+      "fr": "Tape ce qu'il y a dans ton frigo et reçois une recette.",
+      "en": "Type what's in your fridge and get a recipe back."
+     }
+    },
+    {
+     "title": "Shop Demo",
+     "year": "2026",
+     "tags": [
+      "Bolt",
+      "Stripe test"
+     ],
+     "links": [],
+     "v": 1,
+     "c1": "#9db4a0",
+     "c2": "#86a08a",
+     "c3": "#1b2420",
+     "desc": {
+      "fr": "Un prototype de boutique en ligne avec panier et paiement de test.",
+      "en": "An online shop prototype with a cart and test checkout."
+     }
+    },
+    {
+     "title": "Portfolio",
+     "year": "2026",
+     "tags": [
+      "Claude Code"
+     ],
+     "links": [],
+     "v": 3,
+     "c1": "#f4efe6",
+     "c2": "#1f4d3a",
+     "c3": "#1b2420",
+     "desc": {
+      "fr": "Ce site même — conçu et animé avec l'IA comme copilote.",
+      "en": "This very site — designed and animated with AI as a co-pilot."
+     }
+    },
+    {
+     "title": "Habit Loop",
+     "year": "2026",
+     "tags": [
+      "Codex",
+      "PWA"
+     ],
+     "links": [],
+     "v": 5,
+     "c1": "#2f3a35",
+     "c2": "#c8d6c4",
+     "c3": "#f4efe6",
+     "desc": {
+      "fr": "Une appli de suivi d'habitudes qui marche hors ligne sur ton téléphone.",
+      "en": "A habit tracker app that works offline on your phone."
+     }
+    }
+   ]
+  }
+ },
+ "stack": {
+  "year1": [
+   {
+    "name": "HTML",
+    "icon": "devicon-html5-plain",
+    "st": {
+     "fr": "En cours",
+     "en": "Learning"
+    }
+   },
+   {
+    "name": "CSS",
+    "icon": "devicon-css3-plain",
+    "st": {
+     "fr": "En cours",
+     "en": "Learning"
+    }
+   },
+   {
+    "name": "JavaScript",
+    "icon": "devicon-javascript-plain",
+    "st": {
+     "fr": "En cours",
+     "en": "Learning"
+    }
+   },
+   {
+    "name": "PHP",
+    "icon": "devicon-php-plain",
+    "st": {
+     "fr": "Ensuite",
+     "en": "Next"
+    }
+   },
+   {
+    "name": "SQL / MySQL",
+    "icon": "devicon-mysql-plain",
+    "st": {
+     "fr": "Ensuite",
+     "en": "Next"
+    }
+   },
+   {
+    "name": "Python",
+    "icon": "devicon-python-plain",
+    "st": {
+     "fr": "Ensuite",
+     "en": "Next"
+    }
+   },
+   {
+    "name": "Git",
+    "icon": "devicon-git-plain",
+    "st": {
+     "fr": "En cours",
+     "en": "Learning"
+    }
+   }
+  ],
+  "year2": [
+   {
+    "name": "Java",
+    "icon": "devicon-java-plain",
+    "st": {
+     "fr": "Prévu",
+     "en": "Planned"
+    }
+   },
+   {
+    "name": "C#",
+    "icon": "devicon-csharp-plain",
+    "st": {
+     "fr": "Prévu",
+     "en": "Planned"
+    }
+   },
+   {
+    "name": "Symfony",
+    "icon": "devicon-symfony-original",
+    "st": {
+     "fr": "Prévu",
+     "en": "Planned"
+    }
+   },
+   {
+    "name": "React",
+    "icon": "devicon-react-original",
+    "st": {
+     "fr": "Prévu",
+     "en": "Planned"
+    }
+   },
+   {
+    "name": "Node.js",
+    "icon": "devicon-nodejs-plain",
+    "st": {
+     "fr": "Prévu",
+     "en": "Planned"
+    }
+   },
+   {
+    "name": "Linux",
+    "icon": "devicon-linux-plain",
+    "st": {
+     "fr": "Prévu",
+     "en": "Planned"
+    }
+   },
+   {
+    "name": "Docker",
+    "icon": "devicon-docker-plain",
+    "st": {
+     "fr": "Prévu",
+     "en": "Planned"
+    }
+   }
+  ]
+ },
+ "posts": [
+  {
+   "id": "mxdd38ii",
+   "kind": "blog",
+   "title": "New post",
+   "date": "2026-12-07",
+   "excerpt": "",
+   "cover": "uploads/1796653493794-gemini-generated-image-avwzr3avwzr3avwz.webp",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "hgxjkjergtsafsdgbfhgnhgkuyftd"
+    }
+   ],
+   "published": false
+  }
+ ],
+ "texts": {
+  "fr": {},
+  "en": {}
+ }
+}
