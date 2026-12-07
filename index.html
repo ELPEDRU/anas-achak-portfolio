@@ -224,7 +224,7 @@ body.ready .hero-name .ch { transform: none; }
 }
 .hero-portrait img { width: 100%; height: auto; display: block; filter: drop-shadow(0 30px 40px rgba(31,77,58,.18)); }
 @property --xr { syntax: "<length>"; inherits: false; initial-value: 0px; }
-/* x-ray lens: a circle follows the pointer over the hero, hides the portrait and shows the name in blackletter */
+/* x-ray lens: a circle follows the pointer over the hero; inside it the portrait sits blurred behind the name in blackletter */
 .hero-lens {
   position: absolute; inset: 0; z-index: 5; pointer-events: none; background: var(--bg);
   --xr: 0px; transition: --xr .5s var(--ease);
@@ -232,10 +232,11 @@ body.ready .hero-name .ch { transform: none; }
   mask: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), #000 var(--xr), transparent calc(var(--xr) + 1px));
 }
 .hero:hover .hero-lens { --xr: 185px; }
-.hero-lens .hero-name { font-family: "Grenze Gotisch", serif; font-weight: 500; }
+.hero-lens .hero-name { font-family: "Grenze Gotisch", serif; font-weight: 500; z-index: 3; }
+.hero-lens .hero-portrait img { filter: blur(7px); opacity: .5; }
 .hero-lens .ch { text-align: center; }
 @media (pointer: coarse) { .hero-lens { display: none; } }
-.hero-meta { position: absolute; z-index: 3; bottom: 40px; max-width: 240px; font-size: 14px; line-height: 1.5; color: var(--muted); opacity: 0; transform: translateY(20px); transition: all 1s var(--ease) 1s; }
+.hero-meta { position: absolute; z-index: 6; bottom: 40px; max-width: 240px; font-size: 14px; line-height: 1.5; color: var(--muted); opacity: 0; transform: translateY(20px); transition: all 1s var(--ease) 1s; }
 .hero-meta b { color: var(--ink); font-weight: 600; }
 .hero-meta.l { left: 32px; } .hero-meta.r { right: 32px; text-align: right; }
 body.ready .hero-meta { opacity: 1; transform: none; }
@@ -1146,6 +1147,8 @@ heroSec.addEventListener("pointermove", e => {
 const topbar = $(".topbar"), progress = $(".progress");
 const heroName = $(".hero-name");
 // same name, other font, inside the lens; it copies the real name's transform every frame
+const lensImg = heroLens.appendChild($(".hero-portrait").cloneNode(true)).querySelector("img");
+lensImg.alt = "";
 const heroAlt = heroLens.appendChild(heroName.cloneNode(true));
 heroAlt.removeAttribute("aria-label");
 // each blackletter letter gets the exact slot of the letter it replaces, so both names sit in the same place
@@ -1224,6 +1227,7 @@ function loop(now) {
     heroName.style.transform = `translate(0px, calc(-50% + ${(y * 0.35 * m).toFixed(1)}px)) scale(${(1 + y / innerHeight * 0.15).toFixed(4)})`;
     heroName.style.opacity = clamp(1 - y / (innerHeight * 0.85), 0, 1).toFixed(3);
     heroAlt.style.transform = heroName.style.transform; heroAlt.style.opacity = heroName.style.opacity;
+    lensImg.style.visibility = heroImg.style.visibility;
   }
 
   // portrait melts and drips from the hero down into the ring
