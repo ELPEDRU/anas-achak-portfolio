@@ -104,103 +104,97 @@
    },
    "projects": [
     {
-     "title": "Studio Site",
+     "title": "Tremplin",
      "year": "2026",
      "tags": [
-      "Claude",
-      "Next.js"
+      "Python",
+      "FastAPI",
+      "Supabase"
      ],
-     "links": [],
-     "v": 2,
-     "c1": "#bcd3dd",
-     "c2": "#9dbccb",
-     "c3": "#1b2420",
-     "desc": {
-      "fr": "Un site complet de studio, généré puis peaufiné avec des outils d'IA.",
-      "en": "A full studio website generated and refined with AI tools."
-     }
-    },
-    {
-     "title": "Game Stats",
-     "year": "2026",
-     "tags": [
-      "Cursor",
-      "React"
-     ],
-     "links": [],
      "v": 0,
-     "c1": "#1b2420",
-     "c2": "#1f4d3a",
-     "c3": "#e9d8b4",
-     "desc": {
-      "fr": "Un tableau de stats pour un jeu, vibe-codé en un week-end.",
-      "en": "A stats dashboard for a game, vibe-coded in a weekend."
-     }
-    },
-    {
-     "title": "Recipe AI",
-     "year": "2026",
-     "tags": [
-      "Lovable"
-     ],
-     "links": [],
-     "v": 4,
-     "c1": "#f0c9b0",
-     "c2": "#e6ad8b",
-     "c3": "#1b2420",
-     "desc": {
-      "fr": "Tape ce qu'il y a dans ton frigo et reçois une recette.",
-      "en": "Type what's in your fridge and get a recipe back."
-     }
-    },
-    {
-     "title": "Shop Demo",
-     "year": "2026",
-     "tags": [
-      "Bolt",
-      "Stripe test"
-     ],
-     "links": [],
-     "v": 1,
-     "c1": "#9db4a0",
-     "c2": "#86a08a",
-     "c3": "#1b2420",
-     "desc": {
-      "fr": "Un prototype de boutique en ligne avec panier et paiement de test.",
-      "en": "An online shop prototype with a cart and test checkout."
-     }
-    },
-    {
-     "title": "Portfolio",
-     "year": "2026",
-     "tags": [
-      "Claude Code"
-     ],
-     "links": [],
-     "v": 3,
      "c1": "#f4efe6",
-     "c2": "#1f4d3a",
-     "c3": "#1b2420",
+     "c2": "#1f5b46",
+     "c3": "#1b1b1b",
+     "img": "uploads/shot-tremplin.webp",
+     "links": [
+      {
+       "label": "Voir le site",
+       "url": "https://tremplin-alternance.vercel.app/"
+      }
+     ],
      "desc": {
-      "fr": "Ce site même — conçu et animé avec l'IA comme copilote.",
-      "en": "This very site — designed and animated with AI as a co-pilot."
+      "fr": "Site pour trouver une alternance, un stage ou un job étudiant : les offres sont classées selon le CV, puis un email et une lettre de motivation sont préparés pour chacune. L'utilisateur relit et envoie depuis son propre Gmail.",
+      "en": "A site for finding work-study, internships and student jobs: offers are ranked against your CV, then an email and a cover letter are drafted for each one. You review them and send from your own Gmail."
      }
     },
     {
-     "title": "Habit Loop",
+     "title": "bring-to-life",
      "year": "2026",
      "tags": [
-      "Codex",
-      "PWA"
+      "Next.js",
+      "Supabase"
      ],
-     "links": [],
-     "v": 5,
-     "c1": "#2f3a35",
-     "c2": "#c8d6c4",
-     "c3": "#f4efe6",
+     "v": 1,
+     "c1": "#fffbea",
+     "c2": "#f7d23e",
+     "c3": "#111111",
+     "img": "uploads/shot-bring-to-life.webp",
+     "links": [
+      {
+       "label": "Voir le site",
+       "url": "https://bring-to-life-studio.vercel.app/"
+      }
+     ],
      "desc": {
-      "fr": "Une appli de suivi d'habitudes qui marche hors ligne sur ton téléphone.",
-      "en": "A habit tracker app that works offline on your phone."
+      "fr": "Studio qui crée des sites pour les petits commerces (cafés, barbiers, restaurants) et des outils de stock pour pharmacies et boutiques. Site en français, anglais et arabe, avec comptes clients et blog.",
+      "en": "A studio making websites for small businesses (cafés, barbers, restaurants) and stock tools for pharmacies and shops. The site is in French, English and Arabic, with client accounts and a blog."
+     }
+    },
+    {
+     "title": "Are You Cheating?",
+     "year": "2026",
+     "tags": [
+      "Next.js",
+      "Windows app"
+     ],
+     "v": 2,
+     "c1": "#0b0f0e",
+     "c2": "#2ee6a6",
+     "c3": "#eaf4f0",
+     "img": "uploads/shot-areyoucheating.webp",
+     "links": [
+      {
+       "label": "Voir le site",
+       "url": "https://areyoucheating.vercel.app/"
+      }
+     ],
+     "desc": {
+      "fr": "Vérification anti-triche pour les serveurs FiveM : le joueur lance une petite app avec un code, et le staff reçoit en direct un rapport sur les cheats, injecteurs et traces trouvés sur le PC.",
+      "en": "Anti-cheat PC checks for FiveM servers: the player runs a small app with a pin, and staff get a live report on cheats, injectors and traces found on the PC."
+     }
+    },
+    {
+     "title": "VXP.GG",
+     "year": "2026",
+     "tags": [
+      "JavaScript",
+      "Supabase",
+      "Discord"
+     ],
+     "v": 0,
+     "c1": "#140608",
+     "c2": "#e0283c",
+     "c3": "#f4efe6",
+     "img": "uploads/shot-vxp.webp",
+     "links": [
+      {
+       "label": "Voir le site",
+       "url": "https://vxpgg.vercel.app/"
+      }
+     ],
+     "desc": {
+      "fr": "Plateforme autour de Discord : un créateur de bot à cocher et télécharger, des profils Discord en direct (statut, musique, jeu, badges) et un marché avec pièces et boutique.",
+      "en": "A Discord platform: a bot builder where you tick features and download your bot, live Discord profiles (status, music, game, badges) and a market with coins and a shop."
      }
     }
    ]
