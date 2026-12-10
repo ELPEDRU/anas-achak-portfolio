@@ -99,6 +99,7 @@ html.spilling body * { transition: color 1.2s ease, border-color 1.2s ease, back
 .e5-card .e5-acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 8px; }
 .e5-h { font-size: 26px; font-weight: 500; padding: 0 32px; margin: 72px 0 20px; }
 .e5-table-wrap { overflow-x: auto; padding: 0 32px; }
+.e6-table { min-width: 560px; }
 .e5-table { width: 100%; min-width: 760px; border-collapse: collapse; font-size: 14px; }
 .e5-table th, .e5-table td { border-bottom: 1px solid var(--line); padding: 12px 8px; text-align: center; vertical-align: middle; }
 .e5-table th:first-child, .e5-table td:first-child { text-align: left; }
@@ -602,6 +603,9 @@ footer { background: var(--green); color: var(--bg); padding: 70px 0 28px; overf
   <h3 class="e5-h" data-k="e5.matrix.title">Block 1 skills covered by my projects</h3>
   <div class="e5-table-wrap"><table class="e5-table" id="e5Matrix"></table></div>
   <p class="e5-note" data-k="e5.matrix.note">Click a project to open its sheet: context, need, constraints, approach, errors fixed and proof.</p>
+  <h3 class="e5-h" data-k="e6.matrix.title">Block 2 skills — SLAM option (E6 exam)</h3>
+  <div class="e5-table-wrap"><table class="e5-table e6-table" id="e6Matrix"></table></div>
+  <p class="e5-note" data-k="e6.matrix.note">Designing and coding applications, maintaining them, and managing their data. Each sheet details the modelling, the database and the versions.</p>
   <div class="e5-docs" id="e5Docs"></div>
 </section>
 
@@ -770,6 +774,7 @@ const FR = {
   "e5.veille.title": "Veille technologique", "e5.veille.text": "Des synthèses datées sur la sécurité, le web et l'IA, chacune avec ses sources.", "e5.veille.btn": "Lire ma veille",
   "e5.id.title": "Identité professionnelle", "e5.id.text": "Mes profils professionnels, cohérents avec ce portfolio.",
   "e5.matrix.title": "Compétences du bloc 1 mobilisées par mes réalisations", "e5.matrix.note": "Cliquez sur une réalisation pour ouvrir sa fiche : contexte, besoin, contraintes, démarche, erreurs corrigées et preuves.",
+  "e6.matrix.title": "Compétences du bloc 2 — option SLAM (épreuve E6)", "e6.matrix.note": "Concevoir et coder des applications, les maintenir et gérer leurs données. Chaque fiche détaille la modélisation, la base de données et les versions.",
   "e5.col.real": "Réalisation", "e5.col.total": "Réalisations", "e5.gap": "à couvrir",
   "e5.fiche": "Fiche réalisation", "e5.doc.synth": "Tableau de synthèse (.xlsx)", "e5.doc.att": "Attestations de stage", "e5.doc.cv": "CV",
   "foot.legal": "Mentions légales et confidentialité",
@@ -937,12 +942,22 @@ const COMPS = [
   ["c5", { fr: "Mettre à disposition des utilisateurs un service informatique", en: "Deliver an IT service to users" }],
   ["c6", { fr: "Organiser son développement professionnel", en: "Manage your professional development" }],
 ];
+// bloc 2, option SLAM (épreuve E6)
+const COMPS6 = [
+  ["s1", { fr: "Concevoir et développer une solution applicative", en: "Design and develop an application" }],
+  ["s2", { fr: "Assurer la maintenance corrective ou évolutive d'une solution applicative", en: "Maintain and evolve an application" }],
+  ["s3", { fr: "Gérer les données", en: "Manage data" }],
+];
+const ALL_COMPS = [...COMPS, ...COMPS6];
 const E5_FIELDS = [
   ["context", { fr: "Contexte", en: "Context" }],
   ["need", { fr: "Besoin", en: "Need" }],
   ["constraints", { fr: "Contraintes (techniques, budget, juridiques, délais)", en: "Constraints (technical, budget, legal, deadlines)" }],
   ["solution", { fr: "Solution retenue et alternatives écartées", en: "Chosen solution and alternatives" }],
   ["steps", { fr: "Démarche et technologies", en: "Approach and technologies" }],
+  ["model", { fr: "Modélisation et architecture", en: "Modelling and architecture" }],
+  ["data", { fr: "Données : base, requêtes, accès", en: "Data: database, queries, access" }],
+  ["versions", { fr: "Versions, maintenance et documentation", en: "Versions, maintenance and documentation" }],
   ["errors", { fr: "Problèmes rencontrés et corrections", en: "Problems met and fixes" }],
   ["tests", { fr: "Tests et mise en production", en: "Testing and release" }],
   ["role", { fr: "Ma contribution", en: "My contribution" }],
@@ -952,7 +967,7 @@ const hasFiche = p => !!p.e5 && (E5_FIELDS.some(([k]) => L(p.e5[k])) || (p.e5.co
 function openFiche(p, g) {
   const e = p.e5 || {}, blocks = [];
   E5_FIELDS.forEach(([k, label]) => { if (L(e[k])) blocks.push({ t: "h", text: L(label) }, { t: "p", text: L(e[k]) }); });
-  const comps = COMPS.filter(([id]) => (e.comps || []).includes(id));
+  const comps = ALL_COMPS.filter(([id]) => (e.comps || []).includes(id));
   if (comps.length) blocks.push({ t: "h", text: LANG === "fr" ? "Compétences mobilisées" : "Skills used" }, { t: "cards", cards: comps.map(([, n]) => ({ title: L(n), text: "" })) });
   linksOf(p).filter(l => safeUrl(l.url) !== "#").forEach(l => blocks.push({ t: "btn", text: l.label || txt("modal.visit"), url: l.url }));
   openReader({ title: p.title, meta: `${txt("e5.fiche")} · ${L(PROJECTS[g].label)} · ${p.year}`, cover: p.img, blocks: [{ t: "p", text: L(p.desc) }, ...blocks] });
@@ -960,11 +975,14 @@ function openFiche(p, g) {
 (function renderE5() {
   const rows = projectRows().filter(({ p }) => hasFiche(p));
   const count = id => rows.filter(({ p }) => (p.e5.comps || []).includes(id)).length;
-  $("#e5Matrix").innerHTML =
+  const matrix = (sel, COMPS) => {
+  $(sel).innerHTML =
     `<thead><tr><th scope="col">${esc(txt("e5.col.real"))}</th>${COMPS.map(([, n]) => `<th scope="col">${esc(L(n))}</th>`).join("")}</tr></thead>` +
     `<tbody>${rows.map(({ p }, i) => `<tr><td><button data-fiche="${i}">${esc(p.title)}</button></td>${COMPS.map(([id, n]) => (p.e5.comps || []).includes(id) ? `<td class="ok" aria-label="${esc(L(n))}">✓</td>` : "<td></td>").join("")}</tr>`).join("")}</tbody>` +
     `<tfoot><tr><td>${esc(txt("e5.col.total"))}</td>${COMPS.map(([id]) => { const n = count(id); return n ? `<td>${n}</td>` : `<td class="gap">${esc(txt("e5.gap"))}</td>`; }).join("")}</tr></tfoot>`;
-  $("#e5Matrix").addEventListener("click", ev => { const b = ev.target.closest("[data-fiche]"); if (b) { const r = rows[+b.dataset.fiche]; openFiche(r.p, r.g); } });
+  $(sel).addEventListener("click", ev => { const b = ev.target.closest("[data-fiche]"); if (b) { const r = rows[+b.dataset.fiche]; openFiche(r.p, r.g); } });
+  };
+  matrix("#e5Matrix", COMPS); matrix("#e6Matrix", COMPS6);
   const pill = (href, label) => `<a class="pill" href="${esc(src(safeUrl(href)))}" target="_blank" rel="noopener">${esc(label)} ${ICON_UR}</a>`;
   $("#e5Docs").innerHTML = [["synthese", "e5.doc.synth"], ["attestations", "e5.doc.att"], ["cv", "e5.doc.cv"]]
     .filter(([k]) => CONFIG[k] && safeUrl(CONFIG[k]) !== "#").map(([k, t]) => pill(CONFIG[k], txt(t))).join("");
@@ -1635,10 +1653,10 @@ function initAdmin() {
           h("button", { class: "adm-btn del", onclick: () => { p.links.splice(j, 1); render(); } }, "Remove"))),
         h("div", { class: "adm-row" }, h("button", { class: "adm-btn", onclick: () => { p.links.push({ label: p.links.length ? "GitHub" : "Live site", url: "https://" }); render(); } }, "Add link")),
         h("h4", {}, "E5 sheet (BTS SIO) — shown in the Parcours table and the project popup"),
-        ...(p.e5 ||= {}, [["context", "Context: organisation, who asked, what existed"], ["need", "Need"], ["constraints", "Constraints (technical, budget, legal, deadlines)"], ["solution", "Chosen solution and alternatives you rejected"], ["steps", "Approach and technologies (steps, tools, versions)"], ["errors", "Problems met and how you fixed them"], ["tests", "Tests and release"], ["role", "Your contribution (alone or in a team?)"]].map(([k, l]) => field(l, area(p.e5, k)))),
-        h("div", { class: "adm-row" }, COMPS.map(([id, n]) => h("label", { class: "adm-f", style: "flex-direction:row;align-items:center;gap:8px" },
-          h("input", { type: "checkbox", checked: (p.e5.comps || []).includes(id) ? "" : null, onchange: e => { const s = new Set(p.e5.comps || []); e.target.checked ? s.add(id) : s.delete(id); p.e5.comps = COMPS.map(([c]) => c).filter(c => s.has(c)); } }),
-          h("span", {}, n.fr)))),
+        ...(p.e5 ||= {}, [["context", "Context: organisation, who asked, what existed"], ["need", "Need"], ["constraints", "Constraints (technical, budget, legal, deadlines)"], ["solution", "Chosen solution and alternatives you rejected"], ["steps", "Approach and technologies (steps, tools, versions)"], ["model", "E6 · Modelling and architecture (MCD, UML, mockups)"], ["data", "E6 · Data: database, SQL queries, access"], ["versions", "E6 · Versions, maintenance, documentation (Git, fixes)"], ["errors", "Problems met and how you fixed them"], ["tests", "Tests and release"], ["role", "Your contribution (alone or in a team?)"]].map(([k, l]) => field(l, area(p.e5, k)))),
+        h("div", { class: "adm-row" }, ALL_COMPS.map(([id, n]) => h("label", { class: "adm-f", style: "flex-direction:row;align-items:center;gap:8px" },
+          h("input", { type: "checkbox", checked: (p.e5.comps || []).includes(id) ? "" : null, onchange: e => { const s = new Set(p.e5.comps || []); e.target.checked ? s.add(id) : s.delete(id); p.e5.comps = ALL_COMPS.map(([c]) => c).filter(c => s.has(c)); } }),
+          h("span", {}, (id[0] === "s" ? "E6 · " : "E5 · ") + n.fr)))),
         h("h4", {}, "Card"),
         h("div", { class: "adm-row" }, thumb(p.img),
           ...picker(p.img ? "Change picture" : "Add landing page picture", "image/*", path => (p.img = path)),
@@ -1791,7 +1809,7 @@ function initAdmin() {
     (d.config.socials || []).forEach(s => (s.url = safeUrl(s.url)));
     d.config.cv = url(d.config.cv || "");
     d.config.synthese = url(d.config.synthese || ""); d.config.attestations = url(d.config.attestations || "");
-    for (const g of ["hand", "vibe"]) d.projects[g].projects.forEach(p => { if (p.e5) p.e5.comps = (p.e5.comps || []).filter(c => COMPS.some(([id]) => id === c)); });
+    for (const g of ["hand", "vibe"]) d.projects[g].projects.forEach(p => { if (p.e5) p.e5.comps = (p.e5.comps || []).filter(c => ALL_COMPS.some(([id]) => id === c)); });
     delete d.config.city; delete d.config.timeZone;
     d.posts.forEach(p => {
       p.kind = p.kind === "veille" ? "veille" : "blog";

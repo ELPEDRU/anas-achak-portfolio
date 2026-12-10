@@ -53,7 +53,8 @@
       "steps": "HTML pour la structure. Une fonction JavaScript applique un objet de styles à chaque élément ciblé. Page mise en ligne sur GitHub Pages.",
       "role": "Réalisé seul, sans IA.",
       "comps": [
-       "c3"
+       "c3",
+       "s1"
       ]
      }
     },
@@ -163,8 +164,11 @@
       "role": "Réalisé seul, avec une IA comme assistant de code : je définis le besoin, je découpe le travail, je relis, je teste et je mets en ligne.",
       "comps": [
        "c4",
-       "c5"
-      ]
+       "c5",
+       "s1",
+       "s3"
+      ],
+      "data": "Supabase (PostgreSQL) en ligne, SQLite en local quand aucune base n'est configurée."
      }
     },
     {
@@ -198,8 +202,11 @@
       "comps": [
        "c3",
        "c4",
-       "c5"
-      ]
+       "c5",
+       "s1",
+       "s3"
+      ],
+      "data": "Supabase : comptes clients et contenus du site."
      }
     },
     {
@@ -230,7 +237,8 @@
       "steps": "Une application Windows lancée par le joueur avec un code, un serveur qui reçoit le rapport, et un panneau web Next.js pour le staff. Déployé sur Vercel.",
       "role": "Réalisé seul, avec une IA comme assistant de code : je définis le besoin, je découpe le travail, je relis, je teste et je mets en ligne.",
       "comps": [
-       "c5"
+       "c5",
+       "s1"
       ]
      }
     },
@@ -264,8 +272,11 @@
       "role": "Réalisé seul, avec une IA comme assistant de code : je définis le besoin, je découpe le travail, je relis, je teste et je mets en ligne.",
       "comps": [
        "c3",
-       "c5"
-      ]
+       "c5",
+       "s1",
+       "s3"
+      ],
+      "data": "Supabase : profils, pièces et produits du marché."
      }
     },
     {
@@ -291,7 +302,8 @@
       "steps": "Version web avec une fonction serveur qui envoie la photo à l'API Claude ; version mobile avec Expo. Déployé sur Vercel.",
       "role": "Réalisé seul, avec une IA comme assistant de code : je définis le besoin, je découpe le travail, je relis, je teste et je mets en ligne.",
       "comps": [
-       "c5"
+       "c5",
+       "s1"
       ]
      }
     },
@@ -314,7 +326,12 @@
      "e5": {
       "context": "Projet personnel pour le jeu Albion Online.",
       "steps": "Python : overlay toujours au premier plan avec calculateur de raffinage et suivis (argent, activités, PvP, ordres du marché).",
-      "role": "Réalisé seul, avec une IA comme assistant de code : je définis le besoin, je découpe le travail, je relis, je teste et je mets en ligne."
+      "role": "Réalisé seul, avec une IA comme assistant de code : je définis le besoin, je découpe le travail, je relis, je teste et je mets en ligne.",
+      "comps": [
+       "s1",
+       "s3"
+      ],
+      "data": "Base SQLite locale pour le journal d'activité."
      }
     },
     {
