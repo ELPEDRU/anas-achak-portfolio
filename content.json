@@ -370,6 +370,227 @@
  },
  "posts": [
   {
+   "id": "bilan-projets-2026",
+   "kind": "blog",
+   "title": "Mes projets 2026 : du code à la main au vibe coding",
+   "date": "2026-12-10",
+   "excerpt": "Trois sites faits à la main en BTS, sept projets construits avec l'IA : ce que j'ai fait, ce qui a coincé, et ce que j'en ai appris.",
+   "cover": "uploads/shot-tremplin.webp",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Cette année, j'ai construit deux sortes de projets. D'un côté, des sites faits **entièrement à la main** en cours de BTS : HTML, CSS, un peu de JavaScript, sans IA. De l'autre, des projets plus gros, **vibe-codés** : je décris ce que je veux, je travaille avec une IA, et je relis, teste et corrige jusqu'à ce que ça marche en ligne.\n\nCet article raconte les deux, projet par projet : ce que j'ai fait, ce qui a coincé, et ce que j'en ai appris."
+    },
+    {
+     "t": "cards",
+     "cards": [
+      {
+       "title": "3 projets faits main",
+       "text": "GTA VI Fan Page, Chez Bun, Garage Piston"
+      },
+      {
+       "title": "7 projets vibe-codés",
+       "text": "Tremplin, bring-to-life, Are You Cheating?, VXP.GG, Food-cal, Albion stat, Enchanted Forest"
+      },
+      {
+       "title": "Tous en ligne ou presque",
+       "text": "Les sites ont un lien « Voir le site » dans la section Projets"
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Partie 1 — Apprendre à la main"
+    },
+    {
+     "t": "p",
+     "text": "Avant de laisser une IA écrire du code, je veux comprendre ce qu'elle écrit. C'est pour ça que mes projets de cours sont faits sans aide : chaque balise, chaque marge, je l'ai tapée moi-même."
+    },
+    {
+     "t": "h",
+     "text": "GTA VI Fan Page : tout le style en JavaScript"
+    },
+    {
+     "t": "img",
+     "src": "uploads/shot-gta6-fan-page.webp",
+     "caption": "GTA VI Fan Page — page d'accueil"
+    },
+    {
+     "t": "p",
+     "text": "Le sujet du TP était inhabituel : le HTML donne la structure, mais **aucune feuille CSS** n'est autorisée. Tout le style passe par JavaScript, élément par élément, avec une petite fonction qui applique un objet de styles à un élément.\n\n**Ce que j'en retiens :** écrire le style en JavaScript montre très vite pourquoi le CSS existe. Sans cascade ni classes, chaque élément doit être ciblé un par un, et le moindre changement de couleur oblige à chercher partout. J'ai compris la cascade CSS en la perdant."
+    },
+    {
+     "t": "btn",
+     "text": "Voir la fan page",
+     "url": "https://elpedru.github.io/anas-achak-portfolio/projects/gta6-fan-page/"
+    },
+    {
+     "t": "h",
+     "text": "Chez Bun : construire section par section"
+    },
+    {
+     "t": "img",
+     "src": "uploads/shot-chez-bun.webp",
+     "caption": "Chez Bun — restaurant de burgers"
+    },
+    {
+     "t": "p",
+     "text": "Pour ce site de restaurant, j'ai d'abord construit chaque partie séparément : la barre de navigation, le hero, la présentation du resto, le contact et le pied de page, chacune dans son propre dossier avec son propre CSS. Ensuite, je les ai assemblées en une seule page **responsive**, avec un formulaire de réservation.\n\n**Ce que j'en retiens :** découper une page en sections rend le travail plus simple, mais l'assemblage révèle tout ce qui ne colle pas : des marges qui se cumulent, des tailles de texte différentes d'une section à l'autre. C'est là que j'ai appris à garder les mêmes valeurs partout."
+    },
+    {
+     "t": "btn",
+     "text": "Voir Chez Bun",
+     "url": "https://elpedru.github.io/anas-achak-portfolio/projects/chez-bun/"
+    },
+    {
+     "t": "h",
+     "text": "Garage Piston : reproduire une maquette"
+    },
+    {
+     "t": "img",
+     "src": "uploads/shot-garage-piston.webp",
+     "caption": "Garage Piston — page d'accueil"
+    },
+    {
+     "t": "p",
+     "text": "Ici, le but était de reproduire une maquette fournie, en version ordinateur et téléphone : un hero sombre avec appel à l'action, des chiffres clés, puis une sélection de voitures.\n\n**Ce que j'en retiens :** une maquette paraît simple tant qu'on ne la mesure pas. Les espacements, l'alignement des cartes et les contrastes demandent plus de temps que le code lui-même. Il me reste d'ailleurs des choses à corriger, comme le logo qui dépasse sur certains écrans."
+    },
+    {
+     "t": "btn",
+     "text": "Voir Garage Piston",
+     "url": "https://elpedru.github.io/anas-achak-portfolio/projects/garage-piston/"
+    },
+    {
+     "t": "hr"
+    },
+    {
+     "t": "h",
+     "text": "Partie 2 — Construire plus grand avec l'IA"
+    },
+    {
+     "t": "p",
+     "text": "Le vibe coding, pour moi, ce n'est pas « l'IA fait tout ». C'est un travail de chef de projet : je décide ce que le site doit faire, je découpe, je relis ce qui est produit, je teste en vrai, et je refuse ce qui ne marche pas. L'IA va vite ; c'est à moi de savoir si le résultat est juste."
+    },
+    {
+     "t": "quote",
+     "text": "L'IA écrit vite. Mon travail, c'est de savoir ce qu'il faut construire, et de vérifier que ça marche vraiment."
+    },
+    {
+     "t": "h",
+     "text": "Tremplin : postuler plus vite"
+    },
+    {
+     "t": "img",
+     "src": "uploads/shot-tremplin.webp",
+     "caption": "Tremplin — page d'accueil"
+    },
+    {
+     "t": "p",
+     "text": "Tremplin aide à trouver une alternance, un stage ou un job étudiant. Les offres sont classées selon le CV, puis un email et une lettre de motivation sont préparés pour chacune. L'utilisateur relit et envoie depuis **son propre Gmail** : rien ne part sans son clic.\n\nC'est mon projet le plus complet techniquement : un serveur en **Python avec FastAPI**, une base **Supabase**, une connexion Google, et un hébergement sur **Vercel**. Chaque utilisateur apporte ses propres clés d'API, et une page montre ce que chaque clé a consommé.\n\n**Ce que j'en retiens :** dès qu'un site envoie des emails au nom de quelqu'un, la confiance devient la fonctionnalité principale. D'où la relecture obligatoire avant chaque envoi."
+    },
+    {
+     "t": "btn",
+     "text": "Voir Tremplin",
+     "url": "https://tremplin-alternance.vercel.app/"
+    },
+    {
+     "t": "h",
+     "text": "bring-to-life : un studio pour les commerces de quartier"
+    },
+    {
+     "t": "img",
+     "src": "uploads/shot-bring-to-life.webp",
+     "caption": "bring-to-life — page d'accueil"
+    },
+    {
+     "t": "p",
+     "text": "bring-to-life propose des sites aux cafés, barbiers et restaurants, et des outils de stock aux pharmacies et boutiques. Le site existe en **français, anglais et arabe**, avec des comptes clients et un blog, sous **Next.js** et **Supabase**.\n\n**Ce que j'en retiens :** gérer l'arabe m'a obligé à penser la mise en page de droite à gauche, pas seulement à traduire les textes. Et vendre un service m'a fait découvrir le côté légal : mentions, données des clients, conditions."
+    },
+    {
+     "t": "btn",
+     "text": "Voir bring-to-life",
+     "url": "https://bring-to-life-studio.vercel.app/"
+    },
+    {
+     "t": "h",
+     "text": "Are You Cheating? : vérifier un PC en deux minutes"
+    },
+    {
+     "t": "img",
+     "src": "uploads/shot-areyoucheating.webp",
+     "caption": "Are You Cheating? — page d'accueil"
+    },
+    {
+     "t": "p",
+     "text": "Sur les serveurs de jeu FiveM, le staff perd du temps à vérifier les joueurs soupçonnés de triche. Avec Are You Cheating?, le joueur reçoit un code, lance une petite application Windows, et un rapport sur les cheats, injecteurs et traces trouvés arrive en direct dans le panneau du staff.\n\n**Ce que j'en retiens :** ce projet relie trois morceaux qui doivent se parler : une application sur le PC du joueur, un serveur, et un site **Next.js** pour le staff. Comprendre qui envoie quoi, et à quel moment, compte plus que le code de chaque morceau."
+    },
+    {
+     "t": "btn",
+     "text": "Voir Are You Cheating?",
+     "url": "https://areyoucheating.vercel.app/"
+    },
+    {
+     "t": "h",
+     "text": "VXP.GG : une plateforme autour de Discord"
+    },
+    {
+     "t": "img",
+     "src": "uploads/shot-vxp.webp",
+     "caption": "VXP.GG — page d'accueil"
+    },
+    {
+     "t": "p",
+     "text": "VXP.GG réunit trois outils : un **créateur de bot Discord** où l'on coche les fonctions voulues avant de télécharger son bot, des **profils Discord en direct** (statut, musique, jeu, badges), et un **marché** avec des pièces et une boutique. Le site est en français, anglais et arabe, avec une connexion Discord.\n\n**Ce que j'en retiens :** un projet avec trois produits dedans devient vite difficile à garder cohérent. J'ai appris à donner à chaque partie sa propre couleur et sa propre page d'entrée, pour qu'on sache toujours où on est."
+    },
+    {
+     "t": "btn",
+     "text": "Voir VXP.GG",
+     "url": "https://vxpgg.vercel.app/"
+    },
+    {
+     "t": "h",
+     "text": "Les autres projets"
+    },
+    {
+     "t": "cards",
+     "cards": [
+      {
+       "title": "Food-cal",
+       "text": "On prend un repas en photo et l'IA estime les aliments et les calories. Version web et version mobile avec Expo."
+      },
+      {
+       "title": "Albion stat",
+       "text": "Un overlay en Python pour le jeu Albion Online : calcul du raffinage, suivi de l'argent, des activités, du PvP et du marché."
+      },
+      {
+       "title": "Enchanted Forest",
+       "text": "Un projet dont je parlerai bientôt plus en détail."
+      }
+     ]
+    },
+    {
+     "t": "hr"
+    },
+    {
+     "t": "h",
+     "text": "Ce que les deux façons de coder m'ont appris"
+    },
+    {
+     "t": "p",
+     "text": "**Le code fait main m'apprend le « comment ».** Je sais pourquoi une marge déborde, pourquoi un élément ne se centre pas, pourquoi la cascade CSS existe. Sans ces bases, je ne pourrais pas relire ce qu'une IA produit.\n\n**Le vibe coding m'apprend le « quoi » et le « pourquoi ».** Il m'oblige à décrire précisément un besoin, à découper un gros projet, à penser à la sécurité, aux données des utilisateurs et à la mise en ligne. Ce sont des compétences de développeur, pas seulement de codeur.\n\nLes deux se complètent : plus je code à la main, mieux je dirige l'IA ; plus je construis de vrais projets avec elle, plus je vois ce qu'il me reste à apprendre."
+    },
+    {
+     "t": "h",
+     "text": "La suite"
+    },
+    {
+     "t": "p",
+     "text": "Pour 2027, je veux continuer les deux en parallèle : progresser en JavaScript et en back-end pendant mon BTS, et transformer un de mes projets en vrai produit utilisé au quotidien. Si un projet vous intéresse, ou si vous cherchez un alternant, la section Contact est juste en dessous."
+    }
+   ],
+   "published": true
+  },
+  {
    "id": "veille-nemesiis",
    "kind": "veille",
    "title": "NemesIIS : une faille IIS exploitée en quelques heures",
