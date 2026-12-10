@@ -26,106 +26,73 @@
    },
    "projects": [
     {
-     "title": "Weather Now",
-     "year": "2025",
+     "title": "GTA VI Fan Page",
+     "year": "2026",
      "tags": [
       "HTML",
-      "CSS",
-      "JS"
+      "JavaScript"
      ],
-     "links": [],
      "v": 0,
-     "c1": "#1f4d3a",
-     "c2": "#2f6b52",
+     "c1": "#1b1530",
+     "c2": "#ff2e87",
      "c3": "#f4efe6",
-     "desc": {
-      "fr": "Une appli météo qui récupère des données en direct depuis une API. Écrite ligne par ligne — sans IA.",
-      "en": "A weather app that pulls live data from an API. Written line by line — no AI."
-     }
-    },
-    {
-     "title": "Quiz Game",
-     "year": "2025",
-     "tags": [
-      "JS",
-      "DOM"
+     "img": "uploads/shot-gta6-fan-page.webp",
+     "links": [
+      {
+       "label": "Voir le site",
+       "url": "https://elpedru.github.io/anas-achak-portfolio/projects/gta6-fan-page/"
+      }
      ],
-     "links": [],
-     "v": 1,
-     "c1": "#e9d8b4",
-     "c2": "#d8c294",
-     "c3": "#1b2420",
      "desc": {
-      "fr": "Un quiz chronométré avec scores et classement enregistrés dans le navigateur.",
-      "en": "A timed quiz with scores and a leaderboard stored in the browser."
+      "fr": "Fan page de GTA VI faite en TP : le HTML pose la structure et tout le style est appliqué en JavaScript, élément par élément, sans aucune feuille CSS.",
+      "en": "A GTA VI fan page made as a class exercise: HTML gives the structure and all the styling is applied in JavaScript, element by element, with no CSS file at all."
      }
     },
     {
-     "title": "Todo Board",
-     "year": "2025",
+     "title": "Chez Bun",
+     "year": "2026",
      "tags": [
       "HTML",
       "CSS",
-      "JS"
+      "Responsive"
      ],
-     "links": [],
-     "v": 2,
-     "c1": "#c8d6c4",
-     "c2": "#a9bfa5",
-     "c3": "#1b2420",
+     "v": 1,
+     "c1": "#fff1dc",
+     "c2": "#d62828",
+     "c3": "#3a1d0e",
+     "img": "uploads/shot-chez-bun.webp",
+     "links": [
+      {
+       "label": "Voir le site",
+       "url": "https://elpedru.github.io/anas-achak-portfolio/projects/chez-bun/"
+      }
+     ],
      "desc": {
-      "fr": "Un tableau de tâches en glisser-déposer — mon premier vrai projet avec des événements et un état.",
-      "en": "A drag-and-drop task board — my first real project with events and state."
+      "fr": "Site d'un restaurant de burgers. Construit section par section (menu, hero, le resto, contact, footer), puis assemblé en une page responsive avec un formulaire de réservation.",
+      "en": "A burger restaurant website. Built section by section (navbar, hero, about, contact, footer), then put together into one responsive page with a booking form."
      }
     },
     {
-     "title": "Calculator",
-     "year": "2024",
-     "tags": [
-      "JS"
-     ],
-     "links": [],
-     "v": 3,
-     "c1": "#2b2f2c",
-     "c2": "#9db4a0",
-     "c3": "#f4efe6",
-     "desc": {
-      "fr": "Une calculatrice simple, utilisable au clavier, avec un historique.",
-      "en": "A clean calculator with keyboard support and a history panel."
-     }
-    },
-    {
-     "title": "Landing v1",
-     "year": "2024",
+     "title": "Garage Piston",
+     "year": "2026",
      "tags": [
       "HTML",
       "CSS"
      ],
-     "links": [],
-     "v": 4,
-     "c1": "#d9cbe0",
-     "c2": "#c3afcf",
-     "c3": "#1b2420",
-     "desc": {
-      "fr": "Ma première landing page, entièrement responsive, faite avec Flexbox et Grid.",
-      "en": "My first landing page, fully responsive, built with Flexbox and Grid."
-     }
-    },
-    {
-     "title": "PHP Blog",
-     "year": "2025",
-     "tags": [
-      "PHP",
-      "MySQL"
+     "v": 2,
+     "c1": "#1c1c1c",
+     "c2": "#f26b0f",
+     "c3": "#f4efe6",
+     "img": "uploads/shot-garage-piston.webp",
+     "links": [
+      {
+       "label": "Voir le site",
+       "url": "https://elpedru.github.io/anas-achak-portfolio/projects/garage-piston/"
+      }
      ],
-     "links": [],
-     "v": 5,
-     "c1": "#f1e6d2",
-     "c2": "#1f4d3a",
-     "c3": "#1b2420",
      "desc": {
-      "fr": "Un petit blog avec connexion, articles et commentaires, sur une base MySQL.",
-      "en": "A small blog with login, posts and comments, backed by a MySQL database."
+      "fr": "Page d'accueil d'un garage de voitures d'occasion, reproduite à partir d'une maquette : hero avec appel à l'action, chiffres clés et sélection de véhicules.",
+      "en": "Home page for a used-car garage, built from a design mockup: a hero with call to action, key figures and a selection of cars."
      }
     }
    ]

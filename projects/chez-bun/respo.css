@@ -1,0 +1,927 @@
+
+* {
+    margin: 0;
+    font-family: "Playwrite AR Guides", cursive;
+    padding: 0;
+}
+/* Desktop */
+
+.navbar {
+    /* le header du navbar fond rouge qui prend toute la ligne */
+    width: 100%;
+    height: 60px;
+    background: #c32b2b;
+    border-bottom: 1px solid #c32b2b;
+    position: fixed;
+    z-index: 1000;
+    /* s'assure que la bar reste au dessus du contenu */
+}
+.placement_navbar {
+    /* Le placement de Chez Bun et les bouttons navigations*/
+    max-width: 1030px;
+    height: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    list-style: none;
+    padding: 5px;
+
+}
+.nav a {
+    /* bouttons navigation à droite*/
+    text-decoration: none;
+    font-size: 16px;
+    color: #ffffff;
+}
+.nav li {
+  padding: 12px 20px;
+  border-radius: 30px;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.nav li:hover {
+  background: #790202;
+  transform: scale(1.1);
+}
+.nom_logo {
+    /* Nom du logo "Chez" */
+    color: #ffffff;
+    font-size: 25px;
+}
+.nom_logo span {
+    /* Nom du logo "Bun" */
+    color: orange;
+}
+.contact {
+    width: 100%;
+    margin: 0 auto;
+    text-align: left;
+    padding-top: 50px;
+    padding-bottom: 30px;
+    background-color: #FFF;
+}
+.contact1 {
+    margin-left: 700px;
+}
+
+.inp {
+    width: 500px;
+    height: 35px;
+    margin-bottom: 10px;
+    border: 2px solid #e2c099;
+    border-radius: 5px;
+}
+.msg {
+    width: 500px;
+    height: 100px;
+    margin-bottom: 25px;
+    border-radius: 5px;
+    border: 2px solid #e2c099;
+}
+.btn {
+    text-decoration: none;
+    font-size: 16px;
+    color: #f8f4f4;
+    background-color: #b10606;
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 50px;
+}
+.btn:hover {
+    padding: 10px;
+    text-decoration: none;
+    font-size: 18px;
+    background: #790202;
+    border-radius: 50px;
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 50px;
+}
+#ctnt {
+    margin-top: 50px ;
+    text-align: center;
+}
+footer {
+    background-color: rgb(179, 6, 6);
+    padding: 25px;
+    text-align: center;
+    color: aliceblue;
+    
+
+}
+.leresto {
+    background-color: #302003;
+    padding: 70px 0;
+
+}
+.leresto-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+  
+}
+.lerseto-text {
+    flex: 1;
+    margin-left: 200px;
+}
+.leresto h1 {
+    font-size: 48px;
+    color: #fdfdfd;
+    margin-bottom: 20px;
+}
+.leresto li {
+    font-size: 19px;
+    line-height: 1.6;
+    color: #fcfbfb;
+    margin-bottom: 20px;
+}
+.leresto-image {
+    width: 400px;
+    max-width: 100%;
+   
+    margin-left: 450px;
+}
+.hero {
+    background-color: #FFF4E0;
+    padding: 70px 0;
+
+}
+.hero-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+  
+}
+.hero-text {
+    flex: 1;
+    margin-left: 200px;
+}
+.hero h1 {
+    font-size: 48px;
+    color: #3D1F0D;
+    margin-bottom: 20px;
+}
+.hero p {
+    font-size: 17px;
+    line-height: 1.6;
+    color: #3D1F0D;
+    margin-bottom: 20px;
+}
+.hero-image {
+    width: 400px;
+    max-width: 100%;
+    margin-right: 200px;
+}
+.button {
+    display: inline-block;
+    background-color: #D62828;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.button:hover {
+    background-color: #A61E1E;
+}
+/*  Nos burgers  */
+
+.h2-burger {
+  text-align: center;
+
+  color: rgb(59, 39, 39);
+  font-size: 36px;
+    padding: 50px;
+  
+}
+.hero-4 {
+    background-color: #fff;
+}
+
+.nosburgers {
+  width: 100%;
+  box-sizing: border-box;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: space-around;
+  padding: 0 150px 80px;
+  gap: 20px;
+}
+
+.burger-card {
+  /* style commun aux trois cartes */
+  width: 300px;
+  background-color: #fff4e0;
+  padding: 50px 30px;
+  border-radius: 7%;
+  text-align: center;
+}
+
+.burger-card img {
+  display: block;
+  height: 180px;
+  margin: 0 auto;
+}
+
+.typeburger {
+  font-size: 25px;
+  font-weight: bold;
+  color: rgb(59, 39, 39);
+}
+
+.genre {
+  /* type de burger */
+  display: inline-block;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.burger-classique .genre {
+  background-color: #a63707;
+}
+
+.burger-poulet .genre {
+  background-color: #ee9f0e;
+}
+
+.burger-veggie .genre {
+  background-color: #1a9f0c;
+}
+
+.description {
+  margin-top: 20px;
+}
+
+.prix {
+  color: #da0e0e;
+  font-weight: bold;
+  font-size: 17px;
+  margin-top: 20px;
+}
+
+.burger-card {
+  width: 300px;
+  background-color: #fff4e0;
+  padding: 50px 30px;
+  border-radius: 7%;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.burger-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+/* tablete */
+@media (max-width: 1024px){
+.navbar {
+    /* le header du navbar fond rouge qui prend toute la ligne */
+    width: 100%;
+    height: 60px;
+    background: #c32b2b;
+    border-bottom: 1px solid #c32b2b;
+    position: fixed;
+    z-index: 1000;
+    /* s'assure que la bar reste au dessus du contenu */
+}
+.placement_navbar {
+    /* Le placement de Chez Bun et les bouttons navigations*/
+    max-width: 1030px;
+    height: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    list-style: none;
+    padding: 5px;
+
+}
+.nav a {
+    /* bouttons navigation à droite*/
+    text-decoration: none;
+    font-size: 16px;
+    color: #ffffff;
+}
+.nav li:hover {
+    /* hover boutton navigation */
+    padding: 5px;
+    text-decoration: none;
+    font-size: 16px;
+    background: #b30000;
+    border-radius: 50px;
+}
+.nom_logo {
+    /* Nom du logo "Chez" */
+    color: #ffffff;
+    font-size: 25px;
+}
+.nom_logo span {
+    /* Nom du logo "Bun" */
+    color: orange;
+}
+.contact {
+    width: 100%;
+    margin: 0 auto;
+    text-align: left;
+    padding-top: 50px;
+    padding-bottom: 30px;
+    background-color: #fff;
+}
+.contact1 {
+    margin-right: 150px;
+}
+label.contact {
+    margin-left: 280px;
+}
+.inp {
+    width: 500px;
+    height: 35px;
+    margin-bottom: 10px;
+    border: 2px solid #e2c099;
+    border-radius: 5px;
+}
+.msg {
+    width: 500px;
+    height: 100px;
+    margin-bottom: 25px;
+    border-radius: 5px;
+    border: 2px solid #e2c099;
+}
+.btn {
+    text-decoration: none;
+    font-size: 16px;
+    color: #f8f4f4;
+    background-color: #b10606;
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 50px;
+}
+.btn:hover {
+    padding: 10px;
+    text-decoration: none;
+    font-size: 18px;
+    background: #790202;
+    border-radius: 50px;
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 50px;
+}
+#ctnt {
+    margin-top: 50px ;
+    text-align: center;
+}
+footer {
+    background-color: rgb(179, 6, 6);
+    padding: 25px;
+    text-align: center;
+    color: aliceblue;
+    
+
+}
+.leresto {
+    background-color: #302003;
+    padding: 70px 0;
+
+}
+.leresto-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+  
+}
+.lerseto-text {
+    flex: 1;
+    margin-left: 200px;
+}
+.leresto h1 {
+    font-size: 48px;
+    color: #fdfdfd;
+    margin-bottom: 20px;
+}
+.leresto li {
+    font-size: 19px;
+    line-height: 1.6;
+    color: #fcfbfb;
+    margin-bottom: 20px;
+}
+.leresto-image {
+    width: 400px;
+    max-width: 100%;
+   
+    margin-left: 450px;
+}
+.hero {
+    background-color: #FFF4E0;
+    padding: 70px 0;
+
+}
+.hero-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+  
+}
+.hero-text {
+    flex: 1;
+    margin-left: 200px;
+}
+.hero h1 {
+    font-size: 48px;
+    color: #3D1F0D;
+    margin-bottom: 20px;
+}
+.hero p {
+    font-size: 17px;
+    line-height: 1.6;
+    color: #3D1F0D;
+    margin-bottom: 20px;
+}
+.hero-image {
+    width: 400px;
+    max-width: 100%;
+    margin-right: 200px;
+}
+.button {
+    display: inline-block;
+    background-color: #D62828;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.button:hover {
+    background-color: #A61E1E;
+}
+
+}
+
+/* Phones */
+@media (max-width: 670px){
+
+.navbar {
+    /* le header du navbar fond rouge qui prend toute la ligne */
+    width: 100%;
+    height: 60px;
+    background: #c32b2b;
+    border-bottom: 1px solid #c32b2b;
+    z-index: 1000;
+
+
+    /* s'assure que la bar reste au dessus du contenu */
+}
+
+
+.placement_navbar {
+    /* Le placement de Chez Bun et les bouttons navigations*/
+    max-width: 100%;
+    height: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    list-style: none;
+    padding: 5px;
+
+}
+
+.nav a {
+    /* bouttons navigation à droite*/
+    text-decoration: none;
+    font-size: 13px;
+    color: #ffffff;
+}
+
+.nav li:hover {
+    /* hover boutton navigation */
+    padding: 5px;
+    text-decoration: none;
+    font-size: 16px;
+    background: #b30000;
+    border-radius: 50px;
+}
+
+
+.nom_logo {
+    /* Nom du logo "Chez" */
+    color: #ffffff;
+    font-size: 20px;
+}
+
+.nom_logo span {
+    /* Nom du logo "Bun" */
+    color: orange;
+}
+.contact {
+    width: 100%;
+    text-align: left;
+    padding-top: 50px;
+    margin-left: 5px;
+    margin-right: 150px;
+    background-color: #fcfbfb;
+    padding-bottom: 30px;
+}
+.inp {
+    width: 380px;
+    height: 35px;
+    margin-bottom: 10px;
+    border: 2px solid #e2c099;
+    border-radius: 5px;
+}
+.msg {
+    width: 380px;
+    height: 100px;
+    margin-bottom: 25px;
+    border-radius: 5px;
+    border: 2px solid #e2c099;
+    margin-right: 250px
+}
+.btn {
+    text-decoration: none;
+    font-size: 16px;
+    color: #f8f4f4;
+    background-color: #b10606;
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 50px;
+}
+
+.btn:hover {
+    padding: 10px;
+    text-decoration: none;
+    font-size: 18px;
+    background: #790202;
+    border-radius: 50px;
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 50px;
+}
+#ctnt {
+    margin-top: 50px ;
+    margin-left: 10px;
+}
+footer {
+    background-color: rgb(179, 6, 6);
+    padding: 25px;
+    text-align: center;
+    color: aliceblue;
+    
+}
+.leresto {
+    background-color: #302003;
+    padding: 70px 0;
+    width: 100%;
+
+}
+
+.leresto-content {
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+    display: block;
+  
+}
+
+.lerseto-text {
+    flex: 1;
+    margin-bottom: 40px;
+    margin-left: 50px;
+}
+
+.leresto h1 {
+    color: #fdfdfd;
+    font-size: 20px;
+    margin-bottom: 20px;
+    margin-left: 80px;
+}
+
+.leresto li {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #fcfbfb;
+    margin-bottom: 20px;
+    margin-left: 50px;
+}
+
+.leresto-image {
+    width: 400px;
+    max-width: 100%;
+    margin: -9px;
+}
+.hero {
+    background-color: #FFF4E0;
+    padding: 70px 0;
+    width: 100%;
+
+}
+
+.hero-content {
+    
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+    display: block;
+  
+}
+
+.hero-text {
+    flex: 1;
+    margin-bottom: 40px;
+    margin-left: 40px;
+    
+
+}
+
+.hero h1 {
+    font-size: 20px;
+    color: #3D1F0D;
+    margin-bottom: 20px;
+
+}
+
+.hero p {
+    font-size: 11px;
+    line-height: 1.6;
+    color: #3D1F0D;
+    margin-bottom: 20px;
+}
+
+.hero-image {
+    width: 400px;
+    max-width: 100%;
+    margin: -9px;
+    margin-left: 2px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #D62828;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.button:hover {
+    background-color: #A61E1E;
+}
+}
+/* Tablette et mobile  */
+@media (max-width: 900px) {
+
+  /* Hero : le texte passe au-dessus de l'image */
+  .hero {
+    padding: 100px 0 40px;
+  }
+
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text {
+    margin: 0 20px;
+  }
+
+  .hero-image {
+    margin-right: 0;
+    width: 320px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero br,
+  .description br {
+    display: none;
+  }
+
+  /* Nos burgers : les cartes s'empilent */
+  .nosburgers {
+    flex-direction: column;
+    align-items: center;
+    padding: 0 20px 60px;
+    gap: 30px;
+  }
+
+  .burger-card {
+    width: 100%;
+    max-width: 320px;
+    box-sizing: border-box;
+  }
+
+  /* Le resto : image au-dessus, texte centré */
+  .lerestobackground {
+    grid-template-columns: 1fr;
+    padding: 40px 20px;
+  }
+
+  .leresto img {
+    grid-row: auto;
+    justify-self: center;
+    width: 200px;
+  }
+
+  .leresto h3 {
+    align-self: auto;
+    text-align: center;
+    margin-top: 20px;
+  }
+
+  .leresto ul {
+    align-self: auto;
+    line-height: 36px;
+  }
+
+  /* Contact : le formulaire prend la largeur de l'écran */
+  .contact {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 50px 20px 0;
+  }
+
+  .inp,
+  .msg {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+}
+
+/*  Petits téléphones  */
+@media (max-width: 480px) {
+  .nom_logo {
+    font-size: 20px;
+  }
+
+  .nav {
+    gap: 2px;
+  }
+
+  .nav a {
+    font-size: 13px;
+  }
+
+  .nav li {
+    padding: 6px;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+
+  .hero-image {
+    width: 240px;
+  }
+
+  .h2-burger {
+    font-size: 28px;
+  }
+}
+
+/* Contact */
+.contact {
+  width: 100%;
+  margin: 0;
+  padding: 72px 20px 60px;
+  box-sizing: border-box;
+  background-color: #fff;
+}
+
+#ctnt {
+  margin: 0 0 24px;
+  text-align: center;
+  color: #3b2727;
+  font-size: 32px;
+}
+
+.contact1 {
+  width: min(100%, 510px);
+  margin: 0 auto;
+  text-align: left;
+}
+
+.contact1 .txt {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.contact1 .inp,
+.contact1 .msg {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  border: 2px solid #e2c099;
+  border-radius: 5px;
+  padding: 10px;
+  font: inherit;
+}
+
+.contact1 .inp {
+  height: 42px;
+  margin-bottom: 16px;
+}
+
+.contact1 .msg {
+  min-height: 120px;
+  margin-bottom: 20px;
+  resize: vertical;
+}
+
+.contact1 .inp:focus,
+.contact1 .msg:focus {
+  outline: 2px solid #b10606;
+  outline-offset: 2px;
+}
+
+.contact1 .btn {
+  border: 0;
+  cursor: pointer;
+  font: inherit;
+  color: #fff;
+  background-color: #b10606;
+  padding: 10px 20px;
+  border-radius: 50px;
+}
+
+.contact1 .btn:hover {
+  background-color: #790202;
+}
+
+.contact1 .btn:focus-visible {
+  outline: 2px solid #790202;
+  outline-offset: 3px;
+}
+
+@media (min-width: 1025px) and (prefers-reduced-motion: no-preference) {
+  .hero-image {
+    animation: hero-burger-flip 6s linear infinite;
+    transform-origin: center;
+  }
+
+  @keyframes hero-burger-flip {
+    0% {
+      transform: perspective(900px) rotateY(0) scale(1);
+    }
+    50% {
+      transform: perspective(900px) rotateY(180deg) scale(1.08);
+    }
+    100% {
+      transform: perspective(900px) rotateY(360deg) scale(1);
+    }
+  }
+}
+
+@media (min-width: 1025px) and (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .burger-card:hover img {
+    animation: burger-bounce 650ms ease-in-out;
+  }
+
+  @keyframes burger-bounce {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    35% {
+      transform: translateY(-24px);
+    }
+    65% {
+      transform: translateY(-8px);
+    }
+  }
+}

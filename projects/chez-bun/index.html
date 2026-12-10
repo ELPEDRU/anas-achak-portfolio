@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chez Bun - Restaurant</title>
+    <link rel="stylesheet" href="respo.css" />
+    <link rel="icon" type="image/svg+xml" href="imgs/burger-classique.svg">
+  </head>
+  <body>
+<!-- navbar -->
+     <header class="navbar">
+        <nav class="placement_navbar">
+            <div class="logo">
+                <div class="nom_logo">
+                    Chez<span> Bun</span>
+                </div>
+            </div>
+            <ul class="nav">
+                <li><a href="#burgers">Nos burgers</a></li>
+                <li><a href="#leresto">Le resto</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+<!-- hero -->
+            <section class="hero">
+                <div class="hero-content">
+
+                    <div class="hero-text">
+                        <h1>Les meilleurs burgers <br> maison du quartier</h1>
+
+                        <p>Pain du boulanger, viande hachée chaque matin, frites coupées à la main. <br>Sur place ou à emporter, tous les jours de la semaine.</p>
+
+                        <a href="#contact" class="button">Réserver une table</a>
+                    </div>
+
+                    <img src="imgs/hero-burger.svg" alt="Burger" class="hero-image">
+                </div>
+            </section>
+            
+
+
+
+
+<!-- n b -->
+ <!-- nos burgers -->
+<div class="hero-4">
+  <h2 class="h2-burger" id="burgers">Nos burgers</h2>
+  <section class="nosburgers">
+    <div class="burger-card burger-classique">
+      <img src="imgs/burger-classique.svg" alt="Burger classique" />
+      <p class="typeburger">Le Classique</p>
+      <p class="genre">Bœuf</p>
+      <p class="description">
+        Steak haché, cheddar, salade, <br />
+        tomate et oignon rouge.
+      </p>
+      <p class="prix">11,90 €</p>
+    </div>
+
+    <div class="burger-card burger-poulet">
+      <img src="imgs/burger-poulet.svg" alt="Burger poulet" />
+      <p class="typeburger">Le Croustillant</p>
+      <p class="genre">Poulet</p>
+      <p class="description">
+        Poulet pané maison, sauce blanche <br />
+        et salade croquante.
+      </p>
+      <p class="prix">10,90 €</p>
+    </div>
+
+    <div class="burger-card burger-veggie">
+      <img src="imgs/burger-veggie.svg" alt="Burger veggie" />
+      <p class="typeburger">Le Veggie</p>
+      <p class="genre">Végé</p>
+      <p class="description">
+        Galette de légumes, avocat, tomate <br />
+        et pain complet.
+      </p>
+      <p class="prix">10,50 €</p>
+    </div>
+  </section>
+</div>  
+<!-- le resto -->
+            <section id="leresto" class="leresto">
+                <div class="leresto-content">
+                    <img src="imgs/frites.svg" alt="frite" class="leresto-image">
+                    <div class="leresto-text">
+                        <h1>Le resto en bref</h1>
+                            <ul>
+                            <li>Ouvert du lundi au samedi, de 11 h 30 à 22 h</li>
+                            <li>12 rue des Lilas, à 2 minutes du campus</li>
+                            <li>Sur place, à emporter ou en livraison</li>
+                            <li>Menu étudiant à 9,90 € sur présentation de la carte</li>
+                            </ul>
+                    </div>
+                </div>
+            </section>
+<!-- contact --> 
+            <section id="contact" class="contact">
+                <h2 id="ctnt">Contact</h2>
+                <form class="contact1">
+                    <label for="nom" class="txt">Nom</label>
+                    <input type="text" id="nom" name="nom" class="inp" placeholder="Votre nom" required>
+                    <label for="email" class="txt">E-mail</label>
+                    <input type="email" id="email" name="email" class="inp" placeholder="Votre adresse e-mail" required>
+                    <label for="message" class="txt">Message</label>
+                    <textarea
+                    id="message"
+                    class="msg"
+                    name="message"
+                    placeholder="Votre message"
+                    required></textarea>
+                    <button type="submit" class="btn">Envoyer</button>
+                </form>
+            </section>
+</body>
+        <footer >
+                <h4>Chez Bun · Burgers maison</h4>
+                <p>Restaurant fictif · Projet étudiant BTS SIO</p>
+        </footer>
+</html>
