@@ -368,7 +368,70 @@
    }
   ]
  },
- "posts": [],
+ "posts": [
+  {
+   "id": "veille-2026-12",
+   "kind": "veille",
+   "title": "Veille informatique — décembre 2026",
+   "date": "2026-12-10",
+   "excerpt": "Patch Tuesday record, fuites de données dans les écoles, post-quantique, animations CSS et agents de code IA.",
+   "cover": "",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Ma veille de début décembre : la sécurité, le web et les outils de code avec l'IA. Pour chaque sujet, ce qu'il s'est passé et ce que ça change pour moi en BTS."
+    },
+    {
+     "t": "h",
+     "text": "1. Un Patch Tuesday très chargé"
+    },
+    {
+     "t": "p",
+     "text": "Le 8 décembre, Microsoft a publié ses derniers correctifs de l'année : plus de 1 300 failles corrigées, dont une centaine de critiques et plusieurs zero-day ([IT-Connect](https://it-connect.fr/patch-tuesday-decembre-2026-recapitulatif)). Une faille de serveur web IIS, surnommée NemesIIS, a été exploitée quelques heures après sa publication ([SecurityWeek](https://securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure)).\n\n**Ce que j'en retiens :** le délai entre l'annonce d'une faille et son exploitation se compte maintenant en heures. Appliquer les mises à jour vite fait partie du travail, pas d'une tâche « quand on a le temps »."
+    },
+    {
+     "t": "h",
+     "text": "2. Les fuites de données touchent aussi les écoles"
+    },
+    {
+     "t": "p",
+     "text": "L'Université de Brest a subi une fuite qui concerne plus de 30 000 étudiants et personnels ([France Info](https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/)). Des clubs de football et des services publics bretons ont aussi signalé des incidents ([Cyberattaque.org](https://www.cyberattaque.org/)).\n\n**Ce que j'en retiens :** une école ou un club n'est pas « trop petit pour être visé ». Sur mes propres projets, je limite les données que je garde et je ne mets jamais de clé secrète dans le code envoyé au navigateur."
+    },
+    {
+     "t": "h",
+     "text": "3. La cryptographie post-quantique s'accélère"
+    },
+    {
+     "t": "p",
+     "text": "L'ANSSI et la NSA poussent les organisations à préparer la cryptographie post-quantique, des algorithmes qui résistent aux futurs ordinateurs quantiques ([Le Monde Informatique](https://www.lemondeinformatique.fr/cybersecurite-conformite)). L'idée : des données volées aujourd'hui pourraient être déchiffrées dans quelques années.\n\n**Ce que j'en retiens :** c'est un sujet d'infrastructure plus que de code au quotidien, mais savoir ce que veut dire « post-quantique » est utile en entretien."
+    },
+    {
+     "t": "h",
+     "text": "4. Côté web : moins de JavaScript pour animer"
+    },
+    {
+     "t": "p",
+     "text": "Avec Firefox 159, les animations liées au défilement (scroll-driven animations) marchent maintenant dans tous les grands navigateurs, en CSS seul ([Dev News Digest](https://dev.to/magnus_ferm/dev-news-digest-9-dec-2026-0600-2ggd)).\n\n**Ce que j'en retiens :** mon portfolio anime plusieurs choses au défilement en JavaScript. Une partie pourrait passer en CSS : moins de code, et plus fluide."
+    },
+    {
+     "t": "h",
+     "text": "5. Les agents de code avec l'IA"
+    },
+    {
+     "t": "p",
+     "text": "Les outils de code avec l'IA ne se contentent plus de compléter des lignes : ils lancent l'application, testent et reproduisent des bugs dans une machine virtuelle ([Dev News Digest](https://dev.to/magnus_ferm/dev-news-digest-1-dec-2026-1800-3hb5), [The CODEW](https://www.thecodew.com/2026/12/developer-tools-watch-december-10.html)).\n\n**Ce que j'en retiens :** j'utilise ces outils pour mes projets « vibe-codés », mais je garde des projets faits à la main pour vraiment apprendre. Comprendre et relire le code reste mon travail."
+    },
+    {
+     "t": "hr"
+    },
+    {
+     "t": "p",
+     "text": "Sources consultées le 10 décembre 2026. Certains chiffres varient selon les sites, je donne des ordres de grandeur."
+    }
+   ],
+   "published": true
+  }
+ ],
  "texts": {
   "fr": {},
   "en": {}
