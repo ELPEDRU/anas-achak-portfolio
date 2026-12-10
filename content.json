@@ -370,6 +370,406 @@
  },
  "posts": [
   {
+   "id": "veille-nemesiis",
+   "kind": "veille",
+   "title": "NemesIIS : une faille IIS exploitée en quelques heures",
+   "date": "2026-12-10",
+   "excerpt": "Une faille des serveurs web Microsoft IIS a été attaquée presque tout de suite après sa publication.",
+   "cover": "",
+   "published": true,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Ce qui se passe"
+    },
+    {
+     "t": "p",
+     "text": "Lors du Patch Tuesday de décembre, Microsoft a corrigé une faille de son serveur web IIS, surnommée NemesIIS. Elle permet de prendre le contrôle d'un serveur à distance, et des attaques ont été vues dans les heures qui ont suivi l'annonce."
+    },
+    {
+     "t": "h",
+     "text": "Pourquoi c'est important"
+    },
+    {
+     "t": "p",
+     "text": "Avant, on avait souvent quelques jours entre la publication d'un correctif et les premières attaques. Aujourd'hui, les attaquants lisent les correctifs et fabriquent un exploit très vite."
+    },
+    {
+     "t": "h",
+     "text": "Ce que j'en retiens"
+    },
+    {
+     "t": "p",
+     "text": "Un serveur exposé sur Internet doit être mis à jour le jour même. En BTS SIO, c'est exactement le rôle de la gestion des correctifs : savoir quels serveurs tournent, et lesquels sont à jour."
+    },
+    {
+     "t": "btn",
+     "text": "Source : SecurityWeek",
+     "url": "https://securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure"
+    }
+   ]
+  },
+  {
+   "id": "veille-patch-tuesday",
+   "kind": "veille",
+   "title": "Patch Tuesday de décembre : le plus gros de l'année",
+   "date": "2026-12-10",
+   "excerpt": "Microsoft a corrigé plus de 1 300 failles d'un coup, dont plusieurs zero-day.",
+   "cover": "",
+   "published": true,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Ce qui se passe"
+    },
+    {
+     "t": "p",
+     "text": "Le 8 décembre, Microsoft a publié ses derniers correctifs de l'année : plus de 1 300 failles, dont une centaine critiques et plusieurs zero-day, c'est-à-dire déjà exploitées avant le correctif. Les chiffres varient un peu selon les sites."
+    },
+    {
+     "t": "h",
+     "text": "Pourquoi c'est important"
+    },
+    {
+     "t": "p",
+     "text": "Une partie de ces failles touche des produits très présents en entreprise : Windows, Exchange, .NET. Une faille Exchange restait même sans correctif au moment de la publication."
+    },
+    {
+     "t": "h",
+     "text": "Ce que j'en retiens"
+    },
+    {
+     "t": "p",
+     "text": "Tester puis déployer les mises à jour fait partie du quotidien d'un technicien. Il faut aussi savoir quoi faire quand il n'y a pas encore de correctif : limiter l'accès, surveiller, appliquer les contournements proposés."
+    },
+    {
+     "t": "btn",
+     "text": "Source : IT-Connect",
+     "url": "https://it-connect.fr/patch-tuesday-decembre-2026-recapitulatif"
+    }
+   ]
+  },
+  {
+   "id": "veille-brest",
+   "kind": "veille",
+   "title": "Fuite de données à l'Université de Brest",
+   "date": "2026-12-10",
+   "excerpt": "Les données de plus de 30 000 étudiants et personnels ont été divulguées.",
+   "cover": "",
+   "published": true,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Ce qui se passe"
+    },
+    {
+     "t": "p",
+     "text": "L'Université de Brest a été victime d'une cyberattaque, et des données de plus de 30 000 étudiants et membres du personnel ont été publiées. D'autres structures, comme des clubs de football et des services publics bretons, ont aussi signalé des incidents ces dernières semaines."
+    },
+    {
+     "t": "h",
+     "text": "Pourquoi c'est important"
+    },
+    {
+     "t": "p",
+     "text": "Les écoles et universités gardent beaucoup de données personnelles, avec souvent peu de moyens pour les protéger. Elles sont donc une cible facile."
+    },
+    {
+     "t": "h",
+     "text": "Ce que j'en retiens"
+    },
+    {
+     "t": "p",
+     "text": "En tant qu'étudiant, je fais attention aux emails qui utilisent mes infos pour paraître crédibles (hameçonnage). En tant que développeur, je garde le moins de données possible dans mes projets."
+    },
+    {
+     "t": "btn",
+     "text": "Source : France Info",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/"
+    }
+   ]
+  },
+  {
+   "id": "veille-post-quantique",
+   "kind": "veille",
+   "title": "Cryptographie post-quantique : l'ANSSI veut accélérer",
+   "date": "2026-12-10",
+   "excerpt": "Il faut préparer dès maintenant des chiffrements qui résisteront aux ordinateurs quantiques.",
+   "cover": "",
+   "published": true,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Ce qui se passe"
+    },
+    {
+     "t": "p",
+     "text": "L'ANSSI et la NSA poussent les organisations à passer à la cryptographie post-quantique : de nouveaux algorithmes de chiffrement pensés pour résister aux futurs ordinateurs quantiques."
+    },
+    {
+     "t": "h",
+     "text": "Pourquoi c'est important"
+    },
+    {
+     "t": "p",
+     "text": "Un attaquant peut voler des données chiffrées aujourd'hui et attendre de pouvoir les déchiffrer plus tard. Les données qui doivent rester secrètes longtemps sont donc déjà concernées."
+    },
+    {
+     "t": "h",
+     "text": "Ce que j'en retiens"
+    },
+    {
+     "t": "p",
+     "text": "Je ne vais pas coder ces algorithmes moi-même, mais je dois comprendre le principe : savoir quels outils (VPN, HTTPS, certificats) utilisent quel chiffrement, et suivre les recommandations de l'ANSSI."
+    },
+    {
+     "t": "btn",
+     "text": "Source : Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite"
+    }
+   ]
+  },
+  {
+   "id": "veille-paname",
+   "kind": "veille",
+   "title": "PANAME : un outil pour savoir si une IA a retenu des données personnelles",
+   "date": "2026-12-10",
+   "excerpt": "La CNIL, l'ANSSI, Inria et le PEReN publient un outil open source pour tester les modèles d'IA.",
+   "cover": "",
+   "published": true,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Ce qui se passe"
+    },
+    {
+     "t": "p",
+     "text": "La CNIL, l'ANSSI, Inria et le PEReN ont publié une première version de PANAME, une bibliothèque open source qui teste si un modèle d'IA a mémorisé des données personnelles de ses données d'entraînement."
+    },
+    {
+     "t": "h",
+     "text": "Pourquoi c'est important"
+    },
+    {
+     "t": "p",
+     "text": "Une IA peut parfois ressortir mot pour mot des informations vues pendant son entraînement, comme un nom ou une adresse. Avec le RGPD, l'entreprise qui utilise ce modèle peut en être responsable."
+    },
+    {
+     "t": "h",
+     "text": "Ce que j'en retiens"
+    },
+    {
+     "t": "p",
+     "text": "Utiliser l'IA dans un projet ne dispense pas du RGPD. Je retiens qu'il existe maintenant des outils officiels pour vérifier ce risque."
+    },
+    {
+     "t": "btn",
+     "text": "Source : Silicon",
+     "url": "https://silicon.fr/data-ia-1372/fuites-de-donnees-des-ia-la-cnil-et-l-anssi-publient-paname-230970"
+    }
+   ]
+  },
+  {
+   "id": "veille-cnil-cookies",
+   "kind": "veille",
+   "title": "Cookies : 7 millions d'euros d'amende pour des sociétés FNAC DARTY",
+   "date": "2026-12-10",
+   "excerpt": "La CNIL sanctionne encore des cookies déposés sans le bon consentement.",
+   "cover": "",
+   "published": true,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Ce qui se passe"
+    },
+    {
+     "t": "p",
+     "text": "La CNIL a sanctionné des sociétés du groupe FNAC DARTY à 7 millions d'euros pour des problèmes de cookies sur leurs sites et applications mobiles."
+    },
+    {
+     "t": "h",
+     "text": "Pourquoi c'est important"
+    },
+    {
+     "t": "p",
+     "text": "Les cookies restent l'un des premiers motifs de sanction de la CNIL. Refuser doit être aussi simple qu'accepter, et rien ne doit être déposé avant le choix de l'utilisateur."
+    },
+    {
+     "t": "h",
+     "text": "Ce que j'en retiens"
+    },
+    {
+     "t": "p",
+     "text": "Sur mes sites, je n'ajoute pas de traceurs dont je n'ai pas besoin. Et si j'en mets un jour, le bandeau doit proposer un vrai bouton « Refuser »."
+    },
+    {
+     "t": "btn",
+     "text": "Source : CNIL",
+     "url": "https://cnil-d10.cnil.fr/fr/actualites"
+    }
+   ]
+  },
+  {
+   "id": "veille-rancons-uk",
+   "kind": "veille",
+   "title": "Royaume-Uni : interdiction de payer les rançons",
+   "date": "2026-12-10",
+   "excerpt": "Hôpitaux, écoles et services publics n'auront plus le droit de payer les cybercriminels.",
+   "cover": "",
+   "published": true,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Ce qui se passe"
+    },
+    {
+     "t": "p",
+     "text": "Au Royaume-Uni, les opérateurs d'infrastructures critiques, les hôpitaux, les conseils municipaux et les écoles ne pourront plus payer les rançons demandées après une attaque par rançongiciel."
+    },
+    {
+     "t": "h",
+     "text": "Pourquoi c'est important"
+    },
+    {
+     "t": "p",
+     "text": "L'objectif est de rendre ces cibles moins intéressantes : si la victime ne peut pas payer, l'attaque rapporte moins. Mais les organisations doivent alors pouvoir redémarrer sans payer."
+    },
+    {
+     "t": "h",
+     "text": "Ce que j'en retiens"
+    },
+    {
+     "t": "p",
+     "text": "Ça montre l'importance des sauvegardes : régulières, testées et isolées du réseau. Sans sauvegarde qui marche, l'interdiction de payer peut bloquer un service pendant des semaines."
+    },
+    {
+     "t": "btn",
+     "text": "Source : Radio-Canada",
+     "url": "https://ici.radio-canada.ca/info/techno/cybersecurite"
+    }
+   ]
+  },
+  {
+   "id": "veille-nextjs",
+   "kind": "veille",
+   "title": "Next.js : une mise à jour de sécurité prévue le 15 décembre",
+   "date": "2026-12-10",
+   "excerpt": "Dix failles corrigées d'un coup, annoncées deux semaines à l'avance.",
+   "cover": "",
+   "published": true,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Ce qui se passe"
+    },
+    {
+     "t": "p",
+     "text": "L'équipe Next.js a annoncé une mise à jour de sécurité coordonnée pour le 15 décembre, qui corrige dix failles. Les développeurs ont été prévenus deux semaines avant pour pouvoir se préparer."
+    },
+    {
+     "t": "h",
+     "text": "Pourquoi c'est important"
+    },
+    {
+     "t": "p",
+     "text": "Next.js fait tourner énormément de sites, dont certains de mes projets vibe-codés. Prévenir à l'avance permet de planifier la mise à jour au lieu de la subir."
+    },
+    {
+     "t": "h",
+     "text": "Ce que j'en retiens"
+    },
+    {
+     "t": "p",
+     "text": "Je dois suivre les annonces de sécurité des outils que j'utilise vraiment, pas seulement l'actualité générale. Le 15 décembre, je mets à jour mes projets Next.js."
+    },
+    {
+     "t": "btn",
+     "text": "Source : JS Dev Space",
+     "url": "https://jsdevspace.substack.com/p/friday-links-48-javascript-releases"
+    }
+   ]
+  },
+  {
+   "id": "veille-scroll-animations",
+   "kind": "veille",
+   "title": "Animations au défilement : maintenant en CSS partout",
+   "date": "2026-12-10",
+   "excerpt": "Avec Firefox 159, tous les grands navigateurs gèrent les animations liées au scroll sans JavaScript.",
+   "cover": "",
+   "published": true,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Ce qui se passe"
+    },
+    {
+     "t": "p",
+     "text": "Firefox 159 active par défaut les scroll-driven animations. Avec Chrome, Edge et Safari, tous les grands navigateurs permettent maintenant d'animer un élément en fonction du défilement, en CSS seul."
+    },
+    {
+     "t": "h",
+     "text": "Pourquoi c'est important"
+    },
+    {
+     "t": "p",
+     "text": "Jusqu'ici, ces effets demandaient du JavaScript qui écoute le défilement. En CSS, le navigateur gère l'animation lui-même : c'est plus fluide et il y a moins de code à maintenir."
+    },
+    {
+     "t": "h",
+     "text": "Ce que j'en retiens"
+    },
+    {
+     "t": "p",
+     "text": "Mon portfolio anime plusieurs éléments au défilement en JavaScript. Une partie pourrait passer en CSS. C'est une bonne piste pour un prochain projet fait main."
+    },
+    {
+     "t": "btn",
+     "text": "Source : Dev News Digest",
+     "url": "https://dev.to/magnus_ferm/dev-news-digest-9-dec-2026-0600-2ggd"
+    }
+   ]
+  },
+  {
+   "id": "veille-agents-ia",
+   "kind": "veille",
+   "title": "Les agents de code IA passent un cap",
+   "date": "2026-12-10",
+   "excerpt": "Les outils d'IA ne complètent plus seulement du code : ils lancent, testent et corrigent des applications.",
+   "cover": "",
+   "published": true,
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Ce qui se passe"
+    },
+    {
+     "t": "p",
+     "text": "Les outils de code avec l'IA travaillent de plus en plus seuls : ils peuvent lancer une application dans une machine virtuelle, la tester, reproduire un bug et proposer une correction. Les grands éditeurs (OpenAI, Anthropic, Microsoft avec GitHub Copilot) sortent de nouvelles versions presque chaque mois."
+    },
+    {
+     "t": "h",
+     "text": "Pourquoi c'est important"
+    },
+    {
+     "t": "p",
+     "text": "Le métier de développeur change : on écrit moins chaque ligne, mais on doit mieux savoir décrire ce qu'on veut, relire et tester ce que l'IA produit."
+    },
+    {
+     "t": "h",
+     "text": "Ce que j'en retiens"
+    },
+    {
+     "t": "p",
+     "text": "C'est pour ça que mon portfolio sépare les projets faits main et les projets vibe-codés. L'IA me fait gagner du temps, mais je dois comprendre le code pour savoir s'il est juste et sûr."
+    },
+    {
+     "t": "btn",
+     "text": "Source : The CODEW",
+     "url": "https://www.thecodew.com/2026/12/developer-tools-watch-december-10.html"
+    }
+   ]
+  },
+  {
    "id": "veille-2026-12",
    "kind": "veille",
    "title": "Veille informatique — décembre 2026",
