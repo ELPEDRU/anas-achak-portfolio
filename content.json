@@ -45,6 +45,16 @@
      "desc": {
       "fr": "Fan page de GTA VI faite en TP : le HTML pose la structure et tout le style est appliqué en JavaScript, élément par élément, sans aucune feuille CSS.",
       "en": "A GTA VI fan page made as a class exercise: HTML gives the structure and all the styling is applied in JavaScript, element by element, with no CSS file at all."
+     },
+     "e5": {
+      "context": "TP de BTS SIO (développement web), à partir d'un sujet et de maquettes fournis.",
+      "need": "Réaliser une fan page GTA VI conforme aux maquettes.",
+      "constraints": "Technique : aucune feuille CSS autorisée, tout le style doit être appliqué en JavaScript.",
+      "steps": "HTML pour la structure. Une fonction JavaScript applique un objet de styles à chaque élément ciblé. Page mise en ligne sur GitHub Pages.",
+      "role": "Réalisé seul, sans IA.",
+      "comps": [
+       "c3"
+      ]
      }
     },
     {
@@ -69,6 +79,15 @@
      "desc": {
       "fr": "Site d'un restaurant de burgers. Construit section par section (menu, hero, le resto, contact, footer), puis assemblé en une page responsive avec un formulaire de réservation.",
       "en": "A burger restaurant website. Built section by section (navbar, hero, about, contact, footer), then put together into one responsive page with a booking form."
+     },
+     "e5": {
+      "context": "Projet de cours de BTS SIO : site d'un restaurant de burgers.",
+      "need": "Présenter le restaurant et ses burgers, et permettre de réserver une table.",
+      "steps": "Chaque section (navigation, hero, présentation, contact, pied de page) développée séparément avec son propre CSS, puis assemblée en une seule page responsive (media queries) avec un formulaire de réservation. Mise en ligne sur GitHub Pages.",
+      "role": "Réalisé seul, sans IA.",
+      "comps": [
+       "c3"
+      ]
      }
     },
     {
@@ -92,6 +111,16 @@
      "desc": {
       "fr": "Page d'accueil d'un garage de voitures d'occasion, reproduite à partir d'une maquette : hero avec appel à l'action, chiffres clés et sélection de véhicules.",
       "en": "Home page for a used-car garage, built from a design mockup: a hero with call to action, key figures and a selection of cars."
+     },
+     "e5": {
+      "context": "Projet de cours de BTS SIO : garage de voitures d'occasion.",
+      "need": "Reproduire la page d'accueil à partir de maquettes ordinateur et téléphone.",
+      "steps": "HTML et CSS : hero avec appel à l'action, chiffres clés, sélection de véhicules. Mise en ligne sur GitHub Pages.",
+      "errors": "Le logo dépasse à gauche sur un écran de 1280 px : correction à faire.",
+      "role": "Réalisé seul, sans IA.",
+      "comps": [
+       "c3"
+      ]
      }
     }
    ]
@@ -124,6 +153,18 @@
      "desc": {
       "fr": "Site pour trouver une alternance, un stage ou un job étudiant : les offres sont classées selon le CV, puis un email et une lettre de motivation sont préparés pour chacune. L'utilisateur relit et envoie depuis son propre Gmail.",
       "en": "A site for finding work-study, internships and student jobs: offers are ranked against your CV, then an email and a cover letter are drafted for each one. You review them and send from your own Gmail."
+     },
+     "e5": {
+      "context": "Projet personnel.",
+      "need": "Chercher une alternance, un stage ou un job étudiant plus vite : classer les offres selon le CV et préparer un email et une lettre de motivation pour chacune.",
+      "constraints": "Juridique : l'utilisateur certifie avoir plus de 18 ans et accepte les conditions d'utilisation ; chacun utilise ses propres clés d'API. Sécurité : rien n'est envoyé sans relecture et clic de l'utilisateur, depuis son propre Gmail.",
+      "steps": "Serveur Python (FastAPI), base Supabase en ligne et SQLite en local, connexion Google, page de suivi de la consommation des clés d'API (alerte à 75 % d'une limite). Déployé sur Vercel.",
+      "tests": "Tests automatisés avec pytest. Déploiement sur Vercel.",
+      "role": "Réalisé seul, avec une IA comme assistant de code : je définis le besoin, je découpe le travail, je relis, je teste et je mets en ligne.",
+      "comps": [
+       "c4",
+       "c5"
+      ]
      }
     },
     {
@@ -147,6 +188,18 @@
      "desc": {
       "fr": "Studio qui crée des sites pour les petits commerces (cafés, barbiers, restaurants) et des outils de stock pour pharmacies et boutiques. Site en français, anglais et arabe, avec comptes clients et blog.",
       "en": "A studio making websites for small businesses (cafés, barbers, restaurants) and stock tools for pharmacies and shops. The site is in French, English and Arabic, with client accounts and a blog."
+     },
+     "e5": {
+      "context": "Projet personnel : studio qui crée des sites pour les commerces de proximité.",
+      "need": "Présenter les offres (packs), montrer des exemples et permettre de demander un devis ou de créer un compte.",
+      "constraints": "Juridique : mentions légales et données des clients (audit de conformité réalisé). Langues : français, anglais et arabe (lecture de droite à gauche).",
+      "steps": "Next.js et Supabase, comptes clients, blog, site trilingue. Déployé sur Vercel.",
+      "role": "Réalisé seul, avec une IA comme assistant de code : je définis le besoin, je découpe le travail, je relis, je teste et je mets en ligne.",
+      "comps": [
+       "c3",
+       "c4",
+       "c5"
+      ]
      }
     },
     {
@@ -170,6 +223,15 @@
      "desc": {
       "fr": "Vérification anti-triche pour les serveurs FiveM : le joueur lance une petite app avec un code, et le staff reçoit en direct un rapport sur les cheats, injecteurs et traces trouvés sur le PC.",
       "en": "Anti-cheat PC checks for FiveM servers: the player runs a small app with a pin, and staff get a live report on cheats, injectors and traces found on the PC."
+     },
+     "e5": {
+      "context": "Projet personnel pour les serveurs de jeu FiveM.",
+      "need": "Permettre au staff de vérifier rapidement le PC d'un joueur soupçonné de triche, sans partage d'écran.",
+      "steps": "Une application Windows lancée par le joueur avec un code, un serveur qui reçoit le rapport, et un panneau web Next.js pour le staff. Déployé sur Vercel.",
+      "role": "Réalisé seul, avec une IA comme assistant de code : je définis le besoin, je découpe le travail, je relis, je teste et je mets en ligne.",
+      "comps": [
+       "c5"
+      ]
      }
     },
     {
@@ -194,6 +256,16 @@
      "desc": {
       "fr": "Plateforme autour de Discord : un créateur de bot à cocher et télécharger, des profils Discord en direct (statut, musique, jeu, badges) et un marché avec pièces et boutique.",
       "en": "A Discord platform: a bot builder where you tick features and download your bot, live Discord profiles (status, music, game, badges) and a market with coins and a shop."
+     },
+     "e5": {
+      "context": "Projet personnel autour de Discord.",
+      "need": "Réunir trois outils : créateur de bot Discord, profils Discord en direct, marché avec pièces et boutique.",
+      "steps": "JavaScript, base Supabase, connexion Discord, site en français, anglais et arabe. Déployé sur Vercel.",
+      "role": "Réalisé seul, avec une IA comme assistant de code : je définis le besoin, je découpe le travail, je relis, je teste et je mets en ligne.",
+      "comps": [
+       "c3",
+       "c5"
+      ]
      }
     },
     {
@@ -212,6 +284,15 @@
      "desc": {
       "fr": "Appli de calories : on prend un repas en photo et l'IA estime les aliments et les calories. Version web et version mobile avec Expo.",
       "en": "A calorie app: take a photo of a meal and AI estimates the foods and calories. Web version plus a mobile version built with Expo."
+     },
+     "e5": {
+      "context": "Projet personnel.",
+      "need": "Estimer les calories d'un repas à partir d'une photo.",
+      "steps": "Version web avec une fonction serveur qui envoie la photo à l'API Claude ; version mobile avec Expo. Déployé sur Vercel.",
+      "role": "Réalisé seul, avec une IA comme assistant de code : je définis le besoin, je découpe le travail, je relis, je teste et je mets en ligne.",
+      "comps": [
+       "c5"
+      ]
      }
     },
     {
@@ -229,6 +310,11 @@
      "desc": {
       "fr": "Overlay en jeu pour Albion Online : calculateur de raffinage, suivi de l'argent gagné, des activités, des combats PvP et des ordres du marché.",
       "en": "In-game overlay for Albion Online: refining calculator and trackers for silver earned, activities, PvP fights and market orders."
+     },
+     "e5": {
+      "context": "Projet personnel pour le jeu Albion Online.",
+      "steps": "Python : overlay toujours au premier plan avec calculateur de raffinage et suivis (argent, activités, PvP, ordres du marché).",
+      "role": "Réalisé seul, avec une IA comme assistant de code : je définis le besoin, je découpe le travail, je relis, je teste et je mets en ligne."
      }
     },
     {

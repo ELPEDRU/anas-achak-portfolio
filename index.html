@@ -4,6 +4,12 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Anas Achak — Portfolio</title>
+<meta name="description" content="Portfolio d'Anas Achak, étudiant en BTS SIO : projets web faits à la main et avec l'IA, veille technologique, parcours et compétences du bloc 1." />
+<link rel="canonical" href="https://elpedru.github.io/anas-achak-portfolio/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Anas Achak — Portfolio BTS SIO" />
+<meta property="og:description" content="Projets web, veille technologique et parcours BTS SIO." />
+<meta property="og:url" content="https://elpedru.github.io/anas-achak-portfolio/" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@500&family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" />
@@ -82,6 +88,28 @@ html.spilling body * { transition: color 1.2s ease, border-color 1.2s ease, back
 .lang-sw { display: flex; gap: 6px; font-family: var(--mono); font-size: 12px; }
 .lang-sw button { color: var(--muted); opacity: .7; transition: color .3s, opacity .3s; }
 .lang-sw button[aria-pressed="true"] { color: var(--ink); opacity: 1; }
+/* ---------- parcours BTS SIO (E5) ---------- */
+.parcours { padding: 18vh 0 6vh; position: relative; z-index: 2; background: var(--bg); }
+.parcours .sec-head p { max-width: 360px; color: var(--muted); line-height: 1.6; }
+.e5-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; padding: 0 32px; }
+@media (max-width: 1100px) { .e5-grid { grid-template-columns: repeat(2, 1fr); } }
+.e5-card { background: var(--bg2); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 12px; }
+.e5-card h3 { font-size: 22px; font-weight: 500; }
+.e5-card p { color: var(--muted); line-height: 1.6; }
+.e5-card .e5-acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 8px; }
+.e5-h { font-size: 26px; font-weight: 500; padding: 0 32px; margin: 72px 0 20px; }
+.e5-table-wrap { overflow-x: auto; padding: 0 32px; }
+.e5-table { width: 100%; min-width: 760px; border-collapse: collapse; font-size: 14px; }
+.e5-table th, .e5-table td { border-bottom: 1px solid var(--line); padding: 12px 8px; text-align: center; vertical-align: middle; }
+.e5-table th:first-child, .e5-table td:first-child { text-align: left; }
+.e5-table thead th { font-weight: 500; color: var(--muted); font-size: 13px; line-height: 1.35; vertical-align: bottom; }
+.e5-table td.ok { color: var(--green); font-weight: 600; }
+.e5-table tfoot td { font-family: var(--mono); font-size: 12px; color: var(--muted); }
+.e5-table tfoot td.gap { color: var(--ink); font-weight: 500; }
+.e5-table td button { text-align: left; text-decoration: underline; text-underline-offset: 3px; }
+.e5-note { padding: 0 32px; margin-top: 14px; color: var(--muted); font-size: 14px; max-width: 760px; line-height: 1.6; }
+.e5-docs { display: flex; flex-wrap: wrap; gap: 12px; padding: 0 32px; margin-top: 32px; }
+@media (max-width: 600px) { .e5-grid { grid-template-columns: 1fr; } .e5-grid, .e5-h, .e5-table-wrap, .e5-note, .e5-docs { padding-left: 20px; padding-right: 20px; } }
 /* ---------- blog / veille ---------- */
 .blog { padding: 18vh 0 6vh; position: relative; z-index: 2; background: var(--bg); }
 .blog .sec-head p { max-width: 320px; color: var(--muted); line-height: 1.6; }
@@ -478,6 +506,7 @@ footer { background: var(--green); color: var(--bg); padding: 70px 0 28px; overf
     <a href="#work" data-nav><span class="roll" data-roll data-k="nav.work">work</span><sup id="c-work"></sup></a>
     <a href="#stack" data-nav><span class="roll" data-roll data-k="nav.stack">stack</span><sup id="c-stack"></sup></a>
     <a href="#blog" data-nav><span class="roll" data-roll data-k="nav.blog">blog</span></a>
+    <a href="#parcours" data-nav><span class="roll" data-roll data-k="nav.parcours">path</span></a>
     <a href="#contact" data-nav><span class="roll" data-roll data-k="nav.contact">contact</span></a>
   </nav>
   <div class="top-right">
@@ -495,6 +524,7 @@ footer { background: var(--green); color: var(--bg); padding: 70px 0 28px; overf
   <a class="menu-link" href="#work" data-nav><span class="roll" data-roll data-k="menu.work">Work</span></a>
   <a class="menu-link" href="#stack" data-nav><span class="roll" data-roll data-k="menu.stack">Stack</span></a>
   <a class="menu-link" href="#blog" data-nav><span class="roll" data-roll data-k="menu.blog">Blog</span></a>
+  <a class="menu-link" href="#parcours" data-nav><span class="roll" data-roll data-k="menu.parcours">Path</span></a>
   <a class="menu-link" href="#contact" data-nav><span class="roll" data-roll data-k="menu.contact">Contact</span></a>
 </div>
 
@@ -557,6 +587,24 @@ footer { background: var(--green); color: var(--bg); padding: 70px 0 28px; overf
   <p class="posts-empty" id="postsEmpty" hidden data-k="blog.empty">The first posts are coming soon.</p>
 </section>
 
+<!-- PARCOURS BTS SIO (E5) -->
+<section class="parcours" id="parcours">
+  <div class="sec-head">
+    <h2 class="sec-title" data-split data-k="e5.title">My BTS SIO path</h2>
+    <p data-fade data-k="e5.intro">Where I'm heading, how I learn, and which skills of the BTS SIO each project covers.</p>
+  </div>
+  <div class="e5-grid">
+    <div class="e5-card" data-fade><h3 data-k="e5.pro.title">Career plan</h3><p data-k="e5.pro.text">Goal: become a full stack developer. Next steps: finish my BTS SIO, find a work-study contract, then continue with a bachelor's degree in development.</p></div>
+    <div class="e5-card" data-fade style="--delay:.08s"><h3 data-k="e5.eap.title">How I learn</h3><p data-k="e5.eap.text">My BTS SIO classes, official documentation (MDN), personal projects I put online, and AI as a coding assistant whose output I review and test. Certifications I'm aiming for: to be confirmed.</p></div>
+    <div class="e5-card" data-fade style="--delay:.16s"><h3 data-k="e5.veille.title">Tech watch</h3><p data-k="e5.veille.text">Dated summaries on security, the web and AI, each with its sources.</p><div class="e5-acts"><button class="pill" id="e5Veille" data-k="e5.veille.btn">Read my tech watch</button></div></div>
+    <div class="e5-card" data-fade style="--delay:.24s"><h3 data-k="e5.id.title">Professional profile</h3><p data-k="e5.id.text">My professional profiles, consistent with this portfolio.</p><div class="e5-acts" id="e5Ids"></div></div>
+  </div>
+  <h3 class="e5-h" data-k="e5.matrix.title">Block 1 skills covered by my projects</h3>
+  <div class="e5-table-wrap"><table class="e5-table" id="e5Matrix"></table></div>
+  <p class="e5-note" data-k="e5.matrix.note">Click a project to open its sheet: context, need, constraints, approach, errors fixed and proof.</p>
+  <div class="e5-docs" id="e5Docs"></div>
+</section>
+
 <!-- CONTACT -->
 <section class="contact" id="contact">
   <div class="contact-grid">
@@ -578,7 +626,7 @@ footer { background: var(--green); color: var(--bg); padding: 70px 0 28px; overf
 
 <footer>
   <div class="foot-track" id="footTrack"></div>
-  <div class="foot-bottom"><span><span data-k="foot.copy">© 2026 Anas Achak</span> <button class="adm-open" id="adminLink">Admin</button></span><a href="#top" data-nav style="display:inline-flex;align-items:center;gap:8px"><span data-k="foot.top">Back to top</span> <svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></a></div>
+  <div class="foot-bottom"><span><span data-k="foot.copy">© 2026 Anas Achak</span> <button class="adm-open" id="legalLink" data-k="foot.legal">Legal notice &amp; privacy</button> <button class="adm-open" id="adminLink">Admin</button></span><a href="#top" data-nav style="display:inline-flex;align-items:center;gap:8px"><span data-k="foot.top">Back to top</span> <svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></a></div>
 </footer>
 
 <!-- PROJECT MODAL -->
@@ -595,6 +643,20 @@ footer { background: var(--green); color: var(--bg); padding: 70px 0 28px; overf
       <div class="m-links" id="mLinks"></div>
     </div>
   </div>
+</div>
+
+<!-- LEGAL NOTICE -->
+<div class="sheet reader" id="legal" role="dialog" aria-modal="true" aria-labelledby="legalTitle"><div class="sheet-bg" data-sheet-close></div>
+  <div class="sheet-box" data-lenis-prevent><button class="modal-close" data-sheet-close aria-label="Close"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+  <article>
+    <h1 id="legalTitle" data-k="legal.title">Legal notice &amp; privacy</h1>
+    <h2 class="b-h" data-k="legal.ed.t">Publisher</h2><div class="b-p"><p data-k="legal.ed">This site is published by Anas Achak, BTS SIO student, as a personal portfolio. Contact: the email address in the Contact section.</p></div>
+    <h2 class="b-h" data-k="legal.host.t">Hosting</h2><div class="b-p"><p data-k="legal.host">GitHub Pages — GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States.</p></div>
+    <h2 class="b-h" data-k="legal.data.t">Personal data (GDPR)</h2><div class="b-p"><p data-k="legal.data">This site stores no data on a server. The contact form opens your own email app: nothing is sent unless you send it yourself. Messages I receive are only used to reply to you and are deleted when the conversation ends. You can ask to access or delete your data by email, and you can file a complaint with the CNIL (cnil.fr).</p></div>
+    <h2 class="b-h" data-k="legal.ck.t">Cookies</h2><div class="b-p"><p data-k="legal.ck">No tracking or audience cookies. Your browser only keeps the language and theme you chose (local storage), which the site needs to work, so no consent banner is required. Fonts (Google Fonts) and icons (jsDelivr) are loaded from their servers, which receive your IP address.</p></div>
+    <h2 class="b-h" data-k="legal.a11y.t">Accessibility</h2><div class="b-p"><p data-k="legal.a11y">The site works with the keyboard, describes its images, and respects the "reduce motion" setting. It has not had a formal RGAA audit.</p></div>
+    <h2 class="b-h" data-k="legal.ip.t">Content and rights</h2><div class="b-p"><p data-k="legal.ip">Texts and projects © Anas Achak. The images in the GTA VI fan page belong to Rockstar Games and are only used in a non-commercial school exercise.</p></div>
+  </article></div>
 </div>
 
 <!-- CONTACT FORM -->
@@ -701,8 +763,25 @@ const FR = {
   "form.note": "Ton appli mail s'ouvre avec le message prêt à partir.",
   "foot.top": "Retour en haut", "foot.track": "Anas Achak — futur dev full stack",
   "modal.visit": "Voir le projet",
+  "nav.parcours": "parcours", "menu.parcours": "Parcours",
+  "e5.title": "Mon parcours BTS SIO", "e5.intro": "Où je vais, comment j'apprends, et quelles compétences du BTS SIO chaque projet mobilise.",
+  "e5.pro.title": "Projet professionnel", "e5.pro.text": "Objectif : devenir développeur full stack. Étapes : terminer mon BTS SIO, trouver une alternance, puis poursuivre en licence ou bachelor développement.",
+  "e5.eap.title": "Mon environnement d'apprentissage", "e5.eap.text": "Mes cours de BTS SIO, la documentation officielle (MDN), des projets personnels mis en ligne, et l'IA comme assistant de code dont je relis et teste le travail. Certifications visées : à préciser.",
+  "e5.veille.title": "Veille technologique", "e5.veille.text": "Des synthèses datées sur la sécurité, le web et l'IA, chacune avec ses sources.", "e5.veille.btn": "Lire ma veille",
+  "e5.id.title": "Identité professionnelle", "e5.id.text": "Mes profils professionnels, cohérents avec ce portfolio.",
+  "e5.matrix.title": "Compétences du bloc 1 mobilisées par mes réalisations", "e5.matrix.note": "Cliquez sur une réalisation pour ouvrir sa fiche : contexte, besoin, contraintes, démarche, erreurs corrigées et preuves.",
+  "e5.col.real": "Réalisation", "e5.col.total": "Réalisations", "e5.gap": "à couvrir",
+  "e5.fiche": "Fiche réalisation", "e5.doc.synth": "Tableau de synthèse (.xlsx)", "e5.doc.att": "Attestations de stage", "e5.doc.cv": "CV",
+  "foot.legal": "Mentions légales et confidentialité",
+  "legal.title": "Mentions légales et confidentialité",
+  "legal.ed.t": "Éditeur", "legal.ed": "Ce site est édité par Anas Achak, étudiant en BTS SIO, à titre de portfolio personnel. Contact : l'adresse email de la section Contact.",
+  "legal.host.t": "Hébergement", "legal.host": "GitHub Pages — GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.",
+  "legal.data.t": "Données personnelles (RGPD)", "legal.data": "Ce site n'enregistre aucune donnée sur un serveur. Le formulaire de contact ouvre votre propre messagerie : rien n'est envoyé sans votre action. Les messages reçus servent uniquement à vous répondre et sont supprimés à la fin de l'échange. Vous pouvez demander l'accès ou la suppression de vos données par email, et adresser une réclamation à la CNIL (cnil.fr).",
+  "legal.ck.t": "Cookies", "legal.ck": "Aucun cookie de suivi ni de mesure d'audience. Votre navigateur garde seulement la langue et le thème choisis (stockage local), nécessaires au fonctionnement du site : aucun bandeau de consentement n'est donc requis. Les polices (Google Fonts) et les icônes (jsDelivr) sont chargées depuis leurs serveurs, qui reçoivent votre adresse IP.",
+  "legal.a11y.t": "Accessibilité", "legal.a11y": "Le site se parcourt au clavier, décrit ses images et respecte le réglage « réduire les animations ». Il n'a pas fait l'objet d'un audit RGAA.",
+  "legal.ip.t": "Contenus et droits", "legal.ip": "Textes et projets © Anas Achak. Les images de la fan page GTA VI appartiennent à Rockstar Games et ne sont utilisées que dans un exercice scolaire non commercial.",
 };
-const EXTRA_TEXTS = { "work.count": "projects", "foot.track": "Anas Achak — future full stack dev", "loader.ready": "Ready", "menu.btn": "Menu", "menu.close": "Close", "contact.copied": "Copied", "contact.copyFail": "Select & copy above", "modal.visit": "Visit project" };
+const EXTRA_TEXTS = { "work.count": "projects", "foot.track": "Anas Achak — future full stack dev", "loader.ready": "Ready", "menu.btn": "Menu", "menu.close": "Close", "contact.copied": "Copied", "contact.copyFail": "Select & copy above", "modal.visit": "Visit project", "e5.col.real": "Project", "e5.col.total": "Projects", "e5.gap": "to cover", "e5.fiche": "Project sheet", "e5.doc.synth": "Summary table (.xlsx)", "e5.doc.att": "Internship certificates", "e5.doc.cv": "CV" };
 let LANG = "fr";
 try { if (localStorage.getItem("lang") === "en") LANG = "en"; } catch {}
 document.documentElement.lang = LANG;
@@ -831,7 +910,7 @@ const BLOCK_HTML = {
 };
 const reader = $("#reader");
 function openReader(p) {
-  $("#article").innerHTML = `<span class="meta">${esc(kindName(p.kind))} · ${esc(fmtDate(p.date))}</span><h1>${esc(p.title || "")}</h1>` +
+  $("#article").innerHTML = `<span class="meta">${esc(p.meta || `${kindName(p.kind)} · ${fmtDate(p.date)}`)}</span><h1>${esc(p.title || "")}</h1>` +
     (okImg(p.cover) ? `<figure><img src="${esc(src(p.cover))}" alt="" /></figure>` : "") +
     (p.blocks || []).map(b => (BLOCK_HTML[b.t] || (() => ""))(b)).join("");
   openSheet(reader);
@@ -848,6 +927,51 @@ function renderPosts() {
 renderPosts();
 $("#blogTabs").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { postKind = b.dataset.kind; renderPosts(); } });
 $("#posts").addEventListener("click", e => { const c = e.target.closest(".post-card"); if (c) openReader(livePosts.find(p => String(p.id) === c.dataset.id)); });
+
+/* ---------- parcours BTS SIO: skills matrix + project sheets (E5) ---------- */
+const COMPS = [
+  ["c1", { fr: "Gérer le patrimoine informatique", en: "Manage IT assets" }],
+  ["c2", { fr: "Répondre aux incidents et aux demandes d'assistance et d'évolution", en: "Handle incidents and support requests" }],
+  ["c3", { fr: "Développer la présence en ligne de l'organisation", en: "Develop the organisation's online presence" }],
+  ["c4", { fr: "Travailler en mode projet", en: "Work in project mode" }],
+  ["c5", { fr: "Mettre à disposition des utilisateurs un service informatique", en: "Deliver an IT service to users" }],
+  ["c6", { fr: "Organiser son développement professionnel", en: "Manage your professional development" }],
+];
+const E5_FIELDS = [
+  ["context", { fr: "Contexte", en: "Context" }],
+  ["need", { fr: "Besoin", en: "Need" }],
+  ["constraints", { fr: "Contraintes (techniques, budget, juridiques, délais)", en: "Constraints (technical, budget, legal, deadlines)" }],
+  ["solution", { fr: "Solution retenue et alternatives écartées", en: "Chosen solution and alternatives" }],
+  ["steps", { fr: "Démarche et technologies", en: "Approach and technologies" }],
+  ["errors", { fr: "Problèmes rencontrés et corrections", en: "Problems met and fixes" }],
+  ["tests", { fr: "Tests et mise en production", en: "Testing and release" }],
+  ["role", { fr: "Ma contribution", en: "My contribution" }],
+];
+const projectRows = () => ["hand", "vibe"].flatMap(g => PROJECTS[g].projects.map(p => ({ p, g })));
+const hasFiche = p => !!p.e5 && (E5_FIELDS.some(([k]) => L(p.e5[k])) || (p.e5.comps || []).length > 0);
+function openFiche(p, g) {
+  const e = p.e5 || {}, blocks = [];
+  E5_FIELDS.forEach(([k, label]) => { if (L(e[k])) blocks.push({ t: "h", text: L(label) }, { t: "p", text: L(e[k]) }); });
+  const comps = COMPS.filter(([id]) => (e.comps || []).includes(id));
+  if (comps.length) blocks.push({ t: "h", text: LANG === "fr" ? "Compétences mobilisées" : "Skills used" }, { t: "cards", cards: comps.map(([, n]) => ({ title: L(n), text: "" })) });
+  linksOf(p).filter(l => safeUrl(l.url) !== "#").forEach(l => blocks.push({ t: "btn", text: l.label || txt("modal.visit"), url: l.url }));
+  openReader({ title: p.title, meta: `${txt("e5.fiche")} · ${L(PROJECTS[g].label)} · ${p.year}`, cover: p.img, blocks: [{ t: "p", text: L(p.desc) }, ...blocks] });
+}
+(function renderE5() {
+  const rows = projectRows().filter(({ p }) => hasFiche(p));
+  const count = id => rows.filter(({ p }) => (p.e5.comps || []).includes(id)).length;
+  $("#e5Matrix").innerHTML =
+    `<thead><tr><th scope="col">${esc(txt("e5.col.real"))}</th>${COMPS.map(([, n]) => `<th scope="col">${esc(L(n))}</th>`).join("")}</tr></thead>` +
+    `<tbody>${rows.map(({ p }, i) => `<tr><td><button data-fiche="${i}">${esc(p.title)}</button></td>${COMPS.map(([id, n]) => (p.e5.comps || []).includes(id) ? `<td class="ok" aria-label="${esc(L(n))}">✓</td>` : "<td></td>").join("")}</tr>`).join("")}</tbody>` +
+    `<tfoot><tr><td>${esc(txt("e5.col.total"))}</td>${COMPS.map(([id]) => { const n = count(id); return n ? `<td>${n}</td>` : `<td class="gap">${esc(txt("e5.gap"))}</td>`; }).join("")}</tr></tfoot>`;
+  $("#e5Matrix").addEventListener("click", ev => { const b = ev.target.closest("[data-fiche]"); if (b) { const r = rows[+b.dataset.fiche]; openFiche(r.p, r.g); } });
+  const pill = (href, label) => `<a class="pill" href="${esc(src(safeUrl(href)))}" target="_blank" rel="noopener">${esc(label)} ${ICON_UR}</a>`;
+  $("#e5Docs").innerHTML = [["synthese", "e5.doc.synth"], ["attestations", "e5.doc.att"], ["cv", "e5.doc.cv"]]
+    .filter(([k]) => CONFIG[k] && safeUrl(CONFIG[k]) !== "#").map(([k, t]) => pill(CONFIG[k], txt(t))).join("");
+  $("#e5Ids").innerHTML = (CONFIG.socials || []).filter(s => /linkedin|github/i.test(s.label || "") && safeUrl(s.url) !== "#").map(s => pill(s.url, s.label)).join("");
+  $("#e5Veille").addEventListener("click", () => { postKind = "veille"; renderPosts(); $("#blog").scrollIntoView({ behavior: REDUCED ? "auto" : "smooth" }); });
+  $("#legalLink").addEventListener("click", () => openSheet($("#legal")));
+})();
 
 /* ---------- sheets (contact form, article reader) ---------- */
 let sheetFocus = null;
@@ -1057,7 +1181,9 @@ function openModal(i) {
   $("#mDesc").textContent = L(p.desc);
   $("#mTags").innerHTML = p.tags.map(t => `<span>${esc(t)}</span>`).join("");
   $("#mLinks").innerHTML = linksOf(p).filter(l => safeUrl(l.url) !== "#").map((l, j) =>
-    `<a class="pill${j ? "" : " solid"}" href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener">${esc(l.label || txt("modal.visit"))} ${ICON_UR}</a>`).join("");
+    `<a class="pill${j ? "" : " solid"}" href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener">${esc(l.label || txt("modal.visit"))} ${ICON_UR}</a>`).join("") +
+    (hasFiche(p) ? `<button class="pill" id="mFiche">${esc(txt("e5.fiche"))}</button>` : "");
+  const fb = $("#mFiche"); if (fb) fb.onclick = () => { closeModal(); openFiche(p, group); };
   lastFocus = document.activeElement;
   modal.classList.add("open"); modal.setAttribute("aria-hidden", "false");
   if (lenis) lenis.stop();
@@ -1508,6 +1634,11 @@ function initAdmin() {
           field("Button text", bind(l, "label")), field("Link (https://…)", bind(l, "url", "url")),
           h("button", { class: "adm-btn del", onclick: () => { p.links.splice(j, 1); render(); } }, "Remove"))),
         h("div", { class: "adm-row" }, h("button", { class: "adm-btn", onclick: () => { p.links.push({ label: p.links.length ? "GitHub" : "Live site", url: "https://" }); render(); } }, "Add link")),
+        h("h4", {}, "E5 sheet (BTS SIO) — shown in the Parcours table and the project popup"),
+        ...(p.e5 ||= {}, [["context", "Context: organisation, who asked, what existed"], ["need", "Need"], ["constraints", "Constraints (technical, budget, legal, deadlines)"], ["solution", "Chosen solution and alternatives you rejected"], ["steps", "Approach and technologies (steps, tools, versions)"], ["errors", "Problems met and how you fixed them"], ["tests", "Tests and release"], ["role", "Your contribution (alone or in a team?)"]].map(([k, l]) => field(l, area(p.e5, k)))),
+        h("div", { class: "adm-row" }, COMPS.map(([id, n]) => h("label", { class: "adm-f", style: "flex-direction:row;align-items:center;gap:8px" },
+          h("input", { type: "checkbox", checked: (p.e5.comps || []).includes(id) ? "" : null, onchange: e => { const s = new Set(p.e5.comps || []); e.target.checked ? s.add(id) : s.delete(id); p.e5.comps = COMPS.map(([c]) => c).filter(c => s.has(c)); } }),
+          h("span", {}, n.fr)))),
         h("h4", {}, "Card"),
         h("div", { class: "adm-row" }, thumb(p.img),
           ...picker(p.img ? "Change picture" : "Add landing page picture", "image/*", path => (p.img = path)),
@@ -1617,7 +1748,7 @@ function initAdmin() {
   function textsTab() {
     const groups = {};
     for (const k of Object.keys(draft.texts.en)) (groups[k.split(".")[0]] ||= []).push(k);
-    const NAMES = { loader: "Loading screen", nav: "Header", theme: "Theme switch", menu: "Mobile menu", hero: "First section", work: "Projects section", stack: "Stack section", blog: "Blog section", contact: "Contact section", form: "Contact form", foot: "Footer", modal: "Project popup" };
+    const NAMES = { loader: "Loading screen", nav: "Header", theme: "Theme switch", menu: "Mobile menu", hero: "First section", work: "Projects section", stack: "Stack section", blog: "Blog section", contact: "Contact section", form: "Contact form", foot: "Footer", modal: "Project popup", e5: "Parcours section (BTS SIO)", legal: "Legal notice" };
     return h("div", {}, h("p", { class: "note" }, "Every text on the page, in French and English. Edit, then save."),
       Object.entries(groups).map(([g, keys]) => h("details", { class: "adm-item" },
         h("summary", {}, NAMES[g] || g),
@@ -1641,7 +1772,13 @@ function initAdmin() {
       h("div", { class: "adm-row" },
         c.cv ? h("a", { class: "adm-btn", href: src(c.cv), target: "_blank", rel: "noopener" }, "Open current CV") : null,
         ...picker(c.cv ? "Replace CV (PDF)" : "Upload CV (PDF)", "application/pdf", path => (c.cv = path)),
-        c.cv ? h("button", { class: "adm-btn del", onclick: () => { c.cv = ""; render(); } }, "Remove CV") : null));
+        c.cv ? h("button", { class: "adm-btn del", onclick: () => { c.cv = ""; render(); } }, "Remove CV") : null),
+      h("h3", {}, "BTS SIO documents (Parcours section)"),
+      [["synthese", "Summary table (.xlsx)", ".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"], ["attestations", "Internship certificates (PDF)", "application/pdf"]].map(([k, l, acc]) =>
+        h("div", { class: "adm-row" },
+          c[k] ? h("a", { class: "adm-btn", href: src(c[k]), target: "_blank", rel: "noopener" }, "Open " + l) : h("span", { class: "note" }, l + ": none yet"),
+          ...picker(c[k] ? "Replace" : "Upload " + l, acc, path => (c[k] = path)),
+          c[k] ? h("button", { class: "adm-btn del", onclick: () => { c[k] = ""; render(); } }, "Remove") : null)));
   }
 
   function clean(d) {
@@ -1653,6 +1790,8 @@ function initAdmin() {
     });
     (d.config.socials || []).forEach(s => (s.url = safeUrl(s.url)));
     d.config.cv = url(d.config.cv || "");
+    d.config.synthese = url(d.config.synthese || ""); d.config.attestations = url(d.config.attestations || "");
+    for (const g of ["hand", "vibe"]) d.projects[g].projects.forEach(p => { if (p.e5) p.e5.comps = (p.e5.comps || []).filter(c => COMPS.some(([id]) => id === c)); });
     delete d.config.city; delete d.config.timeZone;
     d.posts.forEach(p => {
       p.kind = p.kind === "veille" ? "veille" : "blog";
